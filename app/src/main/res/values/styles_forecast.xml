@@ -14,8 +14,12 @@
         <item name="android:layout_height">wrap_content</item>
         <item name="android:includeFontPadding">false</item>
         <item name="android:maxLines">1</item>
-        <item name="android:textColor">#B3FFFFFF</item>
+        <item name="android:textColor">#D9FFFFFF</item>
         <item name="android:textSize">11sp</item>
+        <item name="android:shadowColor">#66000000</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">3</item>
     </style>
 
     <style name="GlassFcIcon">
@@ -35,6 +39,10 @@
         <item name="android:maxLines">1</item>
         <item name="android:textColor">#FFFFFFFF</item>
         <item name="android:textSize">13sp</item>
+        <item name="android:shadowColor">#66000000</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">3</item>
     </style>
 
     <style name="GlassFcLow">
@@ -42,7 +50,11 @@
         <item name="android:layout_height">wrap_content</item>
         <item name="android:includeFontPadding">false</item>
         <item name="android:maxLines">1</item>
-        <item name="android:textColor">#99FFFFFF</item>
+        <item name="android:textColor">#CCFFFFFF</item>
         <item name="android:textSize">12sp</item>
+        <item name="android:shadowColor">#66000000</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">3</item>
     </style>
 </resources>

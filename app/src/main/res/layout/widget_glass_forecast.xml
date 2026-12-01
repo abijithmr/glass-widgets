@@ -21,6 +21,7 @@
             <ImageView
                 android:layout_width="16dp"
                 android:layout_height="16dp"
+                android:importantForAccessibility="no"
                 android:src="@drawable/ic_pin" />
 
             <TextView
@@ -34,7 +35,11 @@
                 android:includeFontPadding="false"
                 android:maxLines="1"
                 android:textColor="#FFFFFFFF"
-                android:textSize="15sp" />
+                android:textSize="15sp"
+                android:shadowColor="#66000000"
+                android:shadowDx="0"
+                android:shadowDy="1"
+                android:shadowRadius="3" />
 
             <TextView
                 android:id="@+id/fc_radar"
@@ -64,7 +69,11 @@
                 android:includeFontPadding="false"
                 android:text="--"
                 android:textColor="#FFFFFFFF"
-                android:textSize="52sp" />
+                android:textSize="52sp"
+                android:shadowColor="#66000000"
+                android:shadowDx="0"
+                android:shadowDy="1"
+                android:shadowRadius="3" />
 
             <LinearLayout
                 android:layout_width="0dp"
@@ -82,7 +91,11 @@
                     android:includeFontPadding="false"
                     android:maxLines="1"
                     android:textColor="#FFFFFFFF"
-                    android:textSize="16sp" />
+                    android:textSize="16sp"
+                    android:shadowColor="#66000000"
+                    android:shadowDx="0"
+                    android:shadowDy="1"
+                    android:shadowRadius="3" />
 
                 <TextView
                     android:id="@+id/fc_hilo"
@@ -91,8 +104,12 @@
                     android:layout_marginTop="3dp"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#B3FFFFFF"
-                    android:textSize="13sp" />
+                    android:textColor="#D9FFFFFF"
+                    android:textSize="13sp"
+                    android:shadowColor="#66000000"
+                    android:shadowDx="0"
+                    android:shadowDy="1"
+                    android:shadowRadius="3" />
 
             </LinearLayout>
 
