@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Liquid glass, near-black. Colours are matched to the reference card: a dark
+  blue-charcoal body (#2C2C34 at the top fading to #23232D at the bottom) that is
+  almost opaque, so it stays dark on any wallpaper.
+  Layers, bottom to top:
+    1. a 1.2dp rim that is bright at the top-left and faint at the bottom-right
+    2. the dark body
+    3. a soft sheen across the top 45% (light catching the glass)
+    4. a faint glow along the bottom edge (light bending back in)
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 1. Rim -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:endColor="#14FFFFFF"
+                android:startColor="#59FFFFFF"
+                android:type="linear" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+
+    <!-- 2. Body -->
+    <item
+        android:bottom="1.2dp"
+        android:left="1.2dp"
+        android:right="1.2dp"
+        android:top="1.2dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="#F223232D"
+                android:startColor="#F22C2C34"
+                android:type="linear" />
+            <corners android:radius="26.8dp" />
+        </shape>
+    </item>
+
+    <!-- 3. Sheen -->
+    <item
+        android:bottom="1.2dp"
+        android:left="1.2dp"
+        android:right="1.2dp"
+        android:top="1.2dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:centerColor="#00FFFFFF"
+                android:centerY="0.45"
+                android:endColor="#00FFFFFF"
+                android:startColor="#1FFFFFFF"
+                android:type="linear" />
+            <corners android:radius="26.8dp" />
+        </shape>
+    </item>
+
+    <!-- 4. Bottom glow -->
+    <item
+        android:bottom="1.2dp"
+        android:left="1.2dp"
+        android:right="1.2dp"
+        android:top="1.2dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="90"
+                android:centerColor="#00FFFFFF"
+                android:centerY="0.8"
+                android:endColor="#00FFFFFF"
+                android:startColor="#0FFFFFFF"
+                android:type="linear" />
+            <corners android:radius="26.8dp" />
+        </shape>
+    </item>
+
+</layer-list>
