@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Clock & Weather: big centred time, date and temperature on one line below -->
+<!-- Clock & Weather: no card. White text straight on the wallpaper, with a soft shadow so it
+     stays readable on light wallpapers. Big centred time; date, icon and temperature below. -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/widget_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/glass_liquid_dark"
-    android:padding="12dp">
+    android:padding="8dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -16,21 +16,21 @@
         <TextClock
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:fontFamily="sans-serif-medium"
             android:format12Hour="hh:mm"
             android:format24Hour="HH:mm"
             android:includeFontPadding="false"
-            android:textColor="#FFFFFFFF"
-            android:textSize="52sp"
-            android:shadowColor="#66000000"
+            android:shadowColor="#8C000000"
             android:shadowDx="0"
-            android:shadowDy="1"
-            android:shadowRadius="3" />
+            android:shadowDy="2"
+            android:shadowRadius="8"
+            android:textColor="#FFFFFFFF"
+            android:textSize="68sp"
+            android:fontFamily="sans-serif-medium" />
 
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="2dp"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
@@ -40,17 +40,18 @@
                 android:format12Hour="EEE, MMM d"
                 android:format24Hour="EEE, MMM d"
                 android:includeFontPadding="false"
-                android:textColor="#E6FFFFFF"
-                android:textSize="15sp"
-                android:shadowColor="#66000000"
+                android:shadowColor="#8C000000"
                 android:shadowDx="0"
                 android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:shadowRadius="5"
+                android:textColor="#FFFFFFFF"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-medium" />
 
             <ImageView
                 android:id="@+id/cw_icon"
-                android:layout_width="18dp"
-                android:layout_height="18dp"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
                 android:layout_marginStart="10dp"
                 android:contentDescription="@null"
                 android:scaleType="fitCenter" />
@@ -61,12 +62,13 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="4dp"
                 android:includeFontPadding="false"
-                android:textColor="#FFFFFFFF"
-                android:textSize="15sp"
-                android:shadowColor="#66000000"
+                android:shadowColor="#8C000000"
                 android:shadowDx="0"
                 android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:shadowRadius="5"
+                android:textColor="#FFFFFFFF"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-medium" />
         </LinearLayout>
     </LinearLayout>
 </FrameLayout>

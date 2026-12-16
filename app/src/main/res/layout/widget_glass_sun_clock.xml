@@ -5,10 +5,10 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/glass_liquid_dark"
-    android:paddingStart="16dp"
+    android:paddingStart="20dp"
     android:paddingEnd="14dp"
-    android:paddingTop="10dp"
-    android:paddingBottom="10dp">
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -19,21 +19,17 @@
         <TextClock
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:fontFamily="sans-serif-medium"
             android:format12Hour="hh:mm"
             android:format24Hour="HH:mm"
             android:includeFontPadding="false"
             android:textColor="#FFFFFFFF"
-            android:textSize="46sp"
-            android:shadowColor="#66000000"
-            android:shadowDx="0"
-            android:shadowDy="1"
-            android:shadowRadius="3" />
+            android:textSize="54sp"
+            android:textStyle="bold" />
 
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
+            android:layout_marginStart="10dp"
             android:orientation="vertical">
 
             <TextClock
@@ -42,17 +38,14 @@
                 android:format12Hour="EEE, MMM d"
                 android:format24Hour="EEE, MMM d"
                 android:includeFontPadding="false"
-                android:textColor="#E6FFFFFF"
+                android:textColor="#FFFFFFFF"
                 android:textSize="14sp"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:textStyle="bold" />
 
             <LinearLayout
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="3dp"
+                android:layout_marginTop="6dp"
                 android:gravity="center_vertical"
                 android:orientation="horizontal">
 
@@ -71,17 +64,14 @@
                     android:includeFontPadding="false"
                     android:textColor="#FFFFFFFF"
                     android:textSize="15sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textStyle="bold" />
             </LinearLayout>
         </LinearLayout>
 
         <FrameLayout
             android:layout_width="0dp"
             android:layout_height="match_parent"
-            android:layout_marginStart="6dp"
+            android:layout_marginStart="8dp"
             android:layout_weight="1">
 
             <ImageView

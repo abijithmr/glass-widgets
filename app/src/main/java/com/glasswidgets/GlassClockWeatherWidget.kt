@@ -7,8 +7,8 @@ import java.util.Calendar
 
 /**
  * Clock & Weather: a big centred time with the date, a white weather icon and the
- * temperature on one line underneath. It uses the near-black liquid glass card
- * (glass_liquid_dark) shared with the Sun Clock. Tap it to choose a city.
+ * temperature on one line underneath. It has no card: the text sits directly on the wallpaper
+ * (fully transparent, like the reference). Tap it to choose a city.
  */
 class GlassClockWeatherWidget : DailyWidget() {
 
@@ -28,7 +28,6 @@ class GlassClockWeatherWidget : DailyWidget() {
     companion object {
         fun create(context: Context, preview: Boolean = false): RemoteViews {
             val views = RemoteViews(context.packageName, R.layout.widget_glass_clock_weather)
-            views.setInt(R.id.widget_root, "setBackgroundResource", R.drawable.glass_liquid_dark)
             bindWeather(context, views, R.id.cw_icon, R.id.cw_weather, preview)
             val setup = Intent(context, WeatherSetupActivity::class.java)
             views.setOnClickPendingIntent(R.id.widget_root, Glass.activity(context, setup, 3))
@@ -46,7 +45,7 @@ class GlassClockWeatherWidget : DailyWidget() {
                 views.setViewVisibility(iconId, android.view.View.GONE)
                 views.setTextViewText(
                     textId,
-                    if (WeatherRepository.savedPlace(context) == null) "Tap to choose a city" else "Updating…"
+                    if (WeatherRepository.savedPlace(context) == null) "Choose a city" else "Updating…"
                 )
                 return
             }
