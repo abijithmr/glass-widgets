@@ -339,6 +339,38 @@
                 android:resource="@xml/glass_date_info" />
         </receiver>
 
+        <!-- widget_glass_clock_weather -->
+        <receiver
+            android:name=".GlassClockWeatherWidget"
+            android:exported="true"
+            android:label="@string/widget_glass_clock_weather">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/glass_clock_weather_info" />
+        </receiver>
+
+        <!-- widget_glass_sun_clock -->
+        <receiver
+            android:name=".GlassSunClockWidget"
+            android:exported="true"
+            android:label="@string/widget_glass_sun_clock">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/glass_sun_clock_info" />
+        </receiver>
+
         <!-- Weather card -->
         <receiver
             android:name=".GlassWeatherCardWidget"

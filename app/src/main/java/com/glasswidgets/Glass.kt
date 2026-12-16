@@ -47,6 +47,8 @@ object Glass {
         GlassCountdownWidget::class.java,
         GlassWeatherWidget::class.java,
         GlassWeatherCardWidget::class.java,
+        GlassClockWeatherWidget::class.java,
+        GlassSunClockWidget::class.java,
         GlassCalendarWeekWidget::class.java,
         GlassCalendarMonthWidget::class.java,
         GlassFocusWidget::class.java,

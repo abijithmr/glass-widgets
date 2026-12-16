@@ -41,6 +41,30 @@ object WidgetCatalog {
             preview = { GlassDigitalClockWidget.create(it) }
         ),
         WidgetEntry(
+            title = "Clock & Weather",
+            category = Category.CLOCKS,
+            description = "A big centred time with the date and the temperature underneath.",
+            sizeLabel = "3 × 2",
+            provider = GlassClockWeatherWidget::class.java,
+            previewWidthDp = 200,
+            previewHeightDp = 140,
+            preview = { GlassClockWeatherWidget.create(it, preview = true) },
+            secondaryLabel = "Choose city",
+            onSecondary = chooseCity
+        ),
+        WidgetEntry(
+            title = "Sun Clock",
+            category = Category.CLOCKS,
+            description = "Time, date and temperature with a sun arc that shows today's sunset.",
+            sizeLabel = "4 × 2",
+            provider = GlassSunClockWidget::class.java,
+            previewWidthDp = null,
+            previewHeightDp = 110,
+            preview = { GlassSunClockWidget.create(it, preview = true) },
+            secondaryLabel = "Choose city",
+            onSecondary = chooseCity
+        ),
+        WidgetEntry(
             title = "Mini Clock",
             category = Category.CLOCKS,
             description = "A slim glass pill with the time and the date.",

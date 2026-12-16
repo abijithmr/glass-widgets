@@ -17,6 +17,10 @@
     <string name="widget_glass_battery">Glass Battery</string>
     <string name="widget_battery_description">Battery level and charging state.</string>
 
+    <string name="widget_glass_clock_weather">Glass Clock &amp; Weather</string>
+    <string name="widget_clock_weather_description">A big time with the date and temperature underneath.</string>
+    <string name="widget_glass_sun_clock">Glass Sun Clock</string>
+    <string name="widget_sun_clock_description">Time, date and temperature with a sun arc showing today\'s sunset.</string>
     <string name="widget_glass_weather_card">Glass Weather Card</string>
     <string name="widget_weather_card_description">City, temperature, humidity, wind and feels-like, with a °C / °F switch.</string>
     <string name="widget_glass_focus">Glass Focus</string>

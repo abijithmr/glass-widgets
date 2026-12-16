@@ -124,7 +124,7 @@ object WeatherRepository {
                 "?latitude=${place.lat}&longitude=${place.lon}" +
                 "&current=temperature_2m,apparent_temperature,weather_code," +
                 "relative_humidity_2m,wind_speed_10m" +
-                "&daily=temperature_2m_max,temperature_2m_min" +
+                "&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset" +
                 "&forecast_days=1&timezone=auto"
             val json = JSONObject(httpGet(url))
             val current = json.getJSONObject("current")
@@ -138,10 +138,35 @@ object WeatherRepository {
                 .putInt("w_hi", daily.getJSONArray("temperature_2m_max").getDouble(0).roundToInt())
                 .putInt("w_lo", daily.getJSONArray("temperature_2m_min").getDouble(0).roundToInt())
                 .apply()
+            // Sunrise and sunset are a bonus for the Sun Clock; never fail the refresh over them.
+            try {
+                val rise = minutesOfDay(daily.getJSONArray("sunrise").getString(0))
+                val set = minutesOfDay(daily.getJSONArray("sunset").getString(0))
+                if (rise != null && set != null) {
+                    Glass.prefs(context).edit().putInt("w_rise", rise).putInt("w_set", set).apply()
+                }
+            } catch (e: Exception) {
+                // keep the previous values
+            }
             true
         } catch (e: Exception) {
             false
         }
+    }
+
+    /** "2026-12-16T18:05" -> 1085 (minutes after midnight, in the city's own time). */
+    private fun minutesOfDay(iso: String): Int? {
+        val time = iso.substringAfter('T', "")
+        val h = time.substringBefore(':').toIntOrNull() ?: return null
+        val m = time.substringAfter(':', "").take(2).toIntOrNull() ?: return null
+        return h * 60 + m
+    }
+
+    /** Sunrise and sunset as minutes after midnight (city time), or null if not fetched yet. */
+    fun sunTimes(context: Context): Pair<Int, Int>? {
+        val p = Glass.prefs(context)
+        if (!p.contains("w_rise") || !p.contains("w_set")) return null
+        return p.getInt("w_rise", 0) to p.getInt("w_set", 0)
     }
 
     /** A simple symbol for a WMO weather code. */
