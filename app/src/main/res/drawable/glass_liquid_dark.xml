@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  Liquid glass, near-black. Body colours are sampled from the reference card:
-  #2C2C34 at the top fading to #22222A at the bottom, almost opaque. The glass cues are kept
+  Liquid glass, near-black. Body colours: the reference card made blacker on request (the reference itself is #2C2C34 to #22222A):
+  #17171C at the top fading to #0B0B0F at the bottom, almost opaque. The glass cues are kept
   quiet on purpose:
     1. a 1dp rim, brighter at the top-left and fading to the bottom-right
     2. the dark body
@@ -30,8 +30,8 @@
         <shape android:shape="rectangle">
             <gradient
                 android:angle="270"
-                android:endColor="#FA22222A"
-                android:startColor="#FA2C2C34"
+                android:endColor="#FC0B0B0F"
+                android:startColor="#FC17171C"
                 android:type="linear" />
             <corners android:radius="21dp" />
         </shape>
