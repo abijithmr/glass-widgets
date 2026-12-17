@@ -115,4 +115,33 @@
     <string name="label_files_widget">Files widget</string>
     <string name="label_pick_folder">Pick a folder</string>
     <string name="preview_unavailable">Preview unavailable</string>
+
+    <!-- Lock screen -->
+    <string name="lock_button">Lock screen clock</string>
+    <string name="lock_wallpaper_label">Refract lock screen</string>
+    <string name="lock_wallpaper_desc">A tall see-through clock with the date and weather for your lock screen.</string>
+    <string name="lock_title">Lock screen</string>
+    <string name="lock_sub">A tall see-through clock, drawn on your lock screen.</string>
+    <string name="lock_preview_desc">Preview of the lock screen</string>
+    <string name="lock_no_city">Choose a city to show the weather.</string>
+    <string name="lock_clock">Clock</string>
+    <string name="lock_opacity">Opacity (lower is more see-through)</string>
+    <string name="lock_size">Size</string>
+    <string name="lock_position">Position (higher moves it down)</string>
+    <string name="lock_format">Time format</string>
+    <string name="lock_fmt_auto">Phone</string>
+    <string name="lock_fmt_12">12 hour</string>
+    <string name="lock_fmt_24">24 hour</string>
+    <string name="lock_show_date">Show the date</string>
+    <string name="lock_show_weather">Show the weather</string>
+    <string name="lock_choose_city">Choose city</string>
+    <string name="lock_background">Background</string>
+    <string name="lock_bg_mountains">Mountains</string>
+    <string name="lock_bg_black">Black</string>
+    <string name="lock_bg_photo">My photo</string>
+    <string name="lock_choose_photo">Choose a photo</string>
+    <string name="lock_photo_failed">That picture could not be read.</string>
+    <string name="lock_set">Set as lock screen</string>
+    <string name="lock_note">On the next screen, tap Set wallpaper and choose Lock screen. Your phone may still draw its own clock over this one; if it lets you hide it, do that in the phone\'s lock screen settings.</string>
+    <string name="lock_picker_missing">This phone has no live wallpaper picker.</string>
 </resources>

@@ -58,7 +58,7 @@ class RefreshWorker(context: Context, params: WorkerParameters) : Worker(context
                 Glass.hasInstances(context, GlassClockWeatherWidget::class.java) ||
                 Glass.hasInstances(context, GlassSunClockWidget::class.java) ||
                 Glass.hasInstances(context, GlassBatteryWidget::class.java)
-            if (!inUse) {
+            if (!inUse && !LockPrefs.isActive(context)) {
                 WorkManager.getInstance(context).cancelUniqueWork(PERIODIC)
             }
         }
