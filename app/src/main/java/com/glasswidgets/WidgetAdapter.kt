@@ -1,7 +1,6 @@
 package com.glasswidgets
 
 import android.content.Context
-import android.content.Intent
 import android.graphics.Color
 import android.graphics.drawable.Drawable
 import android.graphics.drawable.GradientDrawable
@@ -77,13 +76,7 @@ class WidgetAdapter(
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): RecyclerView.ViewHolder {
         val inflater = LayoutInflater.from(parent.context)
         return when (viewType) {
-            TYPE_HEADER -> {
-                val view = inflater.inflate(R.layout.item_header, parent, false)
-                view.findViewById<View>(R.id.btn_lock).setOnClickListener {
-                    it.context.startActivity(Intent(it.context, LockSettingsActivity::class.java))
-                }
-                HeaderHolder(view)
-            }
+            TYPE_HEADER -> HeaderHolder(inflater.inflate(R.layout.item_header, parent, false))
             TYPE_FOOTER -> FooterHolder(inflater.inflate(R.layout.item_footer, parent, false))
             else -> WidgetHolder(inflater.inflate(R.layout.item_widget, parent, false))
         }

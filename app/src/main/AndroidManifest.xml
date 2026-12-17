@@ -71,25 +71,6 @@
             android:exported="false"
             android:label="@string/label_sensors" />
 
-        <!-- Lock screen: the tall clock is a live wallpaper the person sets for the lock screen -->
-        <service
-            android:name=".LockWallpaperService"
-            android:exported="true"
-            android:label="@string/lock_wallpaper_label"
-            android:permission="android.permission.BIND_WALLPAPER">
-            <intent-filter>
-                <action android:name="android.service.wallpaper.WallpaperService" />
-            </intent-filter>
-            <meta-data
-                android:name="android.service.wallpaper"
-                android:resource="@xml/lock_wallpaper" />
-        </service>
-
-        <activity
-            android:name=".LockSettingsActivity"
-            android:exported="true"
-            android:label="@string/lock_title" />
-
         <!-- Bluetooth pop-up opened from the Controls widget -->
         <activity
             android:name=".BluetoothPopupActivity"
