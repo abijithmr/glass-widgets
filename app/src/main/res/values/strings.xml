@@ -22,6 +22,10 @@
     <string name="widget_glass_sun_clock">Refract Sun Clock</string>
     <string name="widget_sun_clock_description">Time, date and temperature with a sun arc showing today\'s sunset.</string>
     <string name="widget_glass_weather_card">Refract Weather Card</string>
+    <string name="widget_glass_forecast">Refract Forecast</string>
+    <string name="widget_forecast_description">Current weather, the next hours, 5 days ahead, and UV, humidity and wind.</string>
+    <string name="widget_glass_calendar_switch">Refract Calendar</string>
+    <string name="widget_calendar_switch_description">Switch between week and month. Buttons add a reminder or an event.</string>
     <string name="widget_weather_card_description">City, temperature, humidity, wind and feels-like, with a °C / °F switch.</string>
     <string name="widget_glass_focus">Refract Focus</string>
     <string name="widget_focus_description">Do Not Disturb for an hour, a day or a weekend.</string>
