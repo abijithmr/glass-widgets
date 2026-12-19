@@ -189,12 +189,17 @@ class GlassMonitorWidget : AppWidgetProvider() {
 
         // ------------------------------------------------------------ drawing
 
-        private const val CPU = 0xFF5CC8FF.toInt()
-        private const val CPU_TEMP = 0xFFFF8A5B.toInt()
-        private const val BATT_TEMP = 0xFFFFC857.toInt()
-        private const val BATT = 0xFF6FD38B.toInt()
-        private const val RAM = 0xFFB48CFF.toInt()
-        private const val STOR = 0xFF4DD0C8.toInt()
+        // White for ordinary readings. Only temperatures are coloured: amber to coral, the
+        // way heat reads. Colour carries meaning here, not decoration.
+        private const val NEUTRAL = 0xF2FFFFFF.toInt()
+        private const val AMBER = 0xFFF2B84B.toInt()
+        private const val CORAL = 0xFFFF7A59.toInt()
+        private const val CPU = NEUTRAL
+        private const val RAM = NEUTRAL
+        private const val STOR = NEUTRAL
+        private const val BATT = NEUTRAL
+        private const val CPU_TEMP = CORAL
+        private const val BATT_TEMP = AMBER
 
         private fun percent(cell: SystemStats.Cell): String =
             cell.fraction?.toInt()?.let { "$it%" } ?: "N/A"

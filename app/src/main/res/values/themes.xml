@@ -5,8 +5,13 @@
     <style name="Theme.GlassWidgets" parent="Theme.Material3.Dark.NoActionBar">
         <item name="colorPrimary">@color/accent</item>
         <item name="colorOnPrimary">@color/on_accent</item>
-        <item name="colorSecondaryContainer">@color/accent_container</item>
+        <item name="colorSecondaryContainer">@color/selected_container</item>
         <item name="colorOnSecondaryContainer">@color/text_primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_high</item>
+        <item name="colorOutline">@color/outline</item>
         <item name="android:windowBackground">@color/app_bg</item>
         <item name="android:statusBarColor">@color/app_bg</item>
         <item name="android:navigationBarColor">@color/app_bg</item>
@@ -187,7 +192,7 @@
 
     <!-- The white Scratchpad editor page -->
     <style name="Theme.Scratch" parent="Theme.Material3.Light.NoActionBar">
-        <item name="colorPrimary">#FF0F9D94</item>
+        <item name="colorPrimary">@color/accent_deep</item>
         <item name="android:windowBackground">@android:color/white</item>
         <item name="android:statusBarColor">#FFF4F6F9</item>
         <item name="android:navigationBarColor">#FFFFFFFF</item>
@@ -195,6 +200,6 @@
 
     <!-- Dark menus and dialogs for the Scratchpad editor in dark mode -->
     <style name="ThemeOverlay.Scratch.Dark" parent="ThemeOverlay.Material3.Dark">
-        <item name="colorPrimary">#FF3FD0C6</item>
+        <item name="colorPrimary">@color/accent</item>
     </style>
 </resources>

@@ -1,13 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="app_bg">#0E1014</color>
-    <color name="surface">#171C22</color>
-    <color name="outline">#2A333C</color>
-    <color name="accent">#4FD0E0</color>
-    <color name="on_accent">#06191D</color>
-    <color name="accent_container">#17414A</color>
-    <color name="text_primary">#EAF2F5</color>
-    <color name="text_secondary">#8FA2AE</color>
+    <!-- App screens: neutral near-black with one amber accent. -->
+    <color name="app_bg">#0D0E10</color>
+    <color name="surface">#16181B</color>
+    <color name="surface_high">#202328</color>
+    <color name="outline">#2A2D32</color>
+    <color name="selected_container">#2B2F36</color>
+    <color name="text_primary">#F2F3F5</color>
+    <color name="text_secondary">#A6ABB3</color>
+
+    <!-- The one accent. On light surfaces (Scratchpad) use accent_deep. -->
+    <color name="accent">#F2B84B</color>
+    <color name="on_accent">#1D1405</color>
+    <color name="accent_deep">#9A6200</color>
 
     <!-- Text on glass: three steps, each 4.5:1 or better on the Regular card over a white wallpaper -->
     <color name="glass_text">#FFFFFFFF</color>

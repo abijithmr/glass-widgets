@@ -77,7 +77,7 @@
                     android:includeFontPadding="false"
                     android:letterSpacing="0.08"
                     android:text="CPU TEMP"
-                    android:textColor="#FFB08F"
+                    android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
                     android:textStyle="bold" />
 
@@ -112,7 +112,7 @@
                     android:includeFontPadding="false"
                     android:letterSpacing="0.08"
                     android:text="MEMORY"
-                    android:textColor="#CDB3FF"
+                    android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
                     android:textStyle="bold" />
 
@@ -147,7 +147,7 @@
                     android:includeFontPadding="false"
                     android:letterSpacing="0.08"
                     android:text="STORAGE"
-                    android:textColor="#8FE8E2"
+                    android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
                     android:textStyle="bold" />
 
@@ -182,7 +182,7 @@
                     android:includeFontPadding="false"
                     android:letterSpacing="0.08"
                     android:text="BATTERY"
-                    android:textColor="#A3E8B5"
+                    android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
                     android:textStyle="bold" />
 

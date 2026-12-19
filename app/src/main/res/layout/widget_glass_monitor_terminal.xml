@@ -26,8 +26,8 @@
                     android:includeFontPadding="false"
                     android:layout_weight="1"
                     android:fontFamily="monospace"
-                    android:text="glass@phone:~$ monitor"
-                    android:textColor="#8CD9A0"
+                    android:text="System"
+                    android:textColor="@color/glass_text_3"
                     android:textSize="11sp" />
 
                 <TextView
@@ -61,7 +61,7 @@
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
                     android:text="CPU"
-                    android:textColor="#5CC8FF"
+                    android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
                     android:textStyle="bold" />
             <ImageView
@@ -83,7 +83,7 @@
                     android:gravity="end"
                     android:maxLines="1"
                     android:text="--"
-                    android:textColor="#E8EEF5"
+                    android:textColor="@color/glass_text_2"
                     android:textSize="11sp" />
         </LinearLayout>
         <LinearLayout
@@ -99,7 +99,7 @@
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
                     android:text="TEMP"
-                    android:textColor="#FF8A5B"
+                    android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
                     android:textStyle="bold" />
             <ImageView
@@ -121,7 +121,7 @@
                     android:gravity="end"
                     android:maxLines="1"
                     android:text="--"
-                    android:textColor="#E8EEF5"
+                    android:textColor="@color/glass_text_2"
                     android:textSize="11sp" />
         </LinearLayout>
         <LinearLayout
@@ -137,7 +137,7 @@
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
                     android:text="MEM"
-                    android:textColor="#B48CFF"
+                    android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
                     android:textStyle="bold" />
             <ImageView
@@ -159,7 +159,7 @@
                     android:gravity="end"
                     android:maxLines="1"
                     android:text="--"
-                    android:textColor="#E8EEF5"
+                    android:textColor="@color/glass_text_2"
                     android:textSize="11sp" />
         </LinearLayout>
         <LinearLayout
@@ -175,7 +175,7 @@
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
                     android:text="DISK"
-                    android:textColor="#4DD0C8"
+                    android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
                     android:textStyle="bold" />
             <ImageView
@@ -197,7 +197,7 @@
                     android:gravity="end"
                     android:maxLines="1"
                     android:text="--"
-                    android:textColor="#E8EEF5"
+                    android:textColor="@color/glass_text_2"
                     android:textSize="11sp" />
         </LinearLayout>
         <LinearLayout
@@ -213,7 +213,7 @@
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
                     android:text="BAT"
-                    android:textColor="#6FD38B"
+                    android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
                     android:textStyle="bold" />
             <ImageView
@@ -235,7 +235,7 @@
                     android:gravity="end"
                     android:maxLines="1"
                     android:text="--"
-                    android:textColor="#E8EEF5"
+                    android:textColor="@color/glass_text_2"
                     android:textSize="11sp" />
         </LinearLayout>
         <LinearLayout
@@ -251,7 +251,7 @@
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
                     android:text="B.TMP"
-                    android:textColor="#FFC857"
+                    android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
                     android:textStyle="bold" />
             <ImageView
@@ -273,7 +273,7 @@
                     android:gravity="end"
                     android:maxLines="1"
                     android:text="--"
-                    android:textColor="#E8EEF5"
+                    android:textColor="@color/glass_text_2"
                     android:textSize="11sp" />
         </LinearLayout>
 

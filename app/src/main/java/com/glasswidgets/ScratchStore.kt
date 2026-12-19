@@ -18,19 +18,19 @@ object ScratchStore {
         prefs(context).edit().putString("text_$widgetId", text.take(MAX_CHARS)).apply()
     }
 
-    /** Colours of one mode. [accent] is the teal button; [onAccent] is the text on it. */
+    /** Colours of one mode. [accent] is the primary button; [onAccent] is the text on it. */
     class Palette(
         val page: Int, val strip: Int, val line: Int, val text: Int, val sub: Int, val hint: Int,
         val ghostFill: Int, val ghostStroke: Int, val accent: Int, val onAccent: Int
     )
 
     private val LIGHT = Palette(
-        0xFFFFFFFF.toInt(), 0xFFF4F6F9.toInt(), 0xFFE1E6EE.toInt(), 0xFF1D2330.toInt(), 0xFF7A849A.toInt(),
-        0xFF9AA3B5.toInt(), 0xFFFFFFFF.toInt(), 0xFFCFD6E1.toInt(), 0xFF0F9D94.toInt(), 0xFFFFFFFF.toInt()
+        0xFFFFFFFF.toInt(), 0xFFF4F6F9.toInt(), 0xFFE1E6EE.toInt(), 0xFF1D2330.toInt(), 0xFF5F697A.toInt(),
+        0xFF7B8497.toInt(), 0xFFFFFFFF.toInt(), 0xFFCFD6E1.toInt(), 0xFF9A6200.toInt(), 0xFFFFFFFF.toInt()
     )
     private val DARK = Palette(
         0xFF14171D.toInt(), 0xFF1C2028.toInt(), 0xFF2A303B.toInt(), 0xFFE8ECF3.toInt(), 0xFF8B93A7.toInt(),
-        0xFF5E667A.toInt(), 0xFF252A34.toInt(), 0xFF3A4150.toInt(), 0xFF3FD0C6.toInt(), 0xFF07201F.toInt()
+        0xFF5E667A.toInt(), 0xFF252A34.toInt(), 0xFF3A4150.toInt(), 0xFFF2B84B.toInt(), 0xFF1D1405.toInt()
     )
 
     fun palette(dark: Boolean): Palette = if (dark) DARK else LIGHT

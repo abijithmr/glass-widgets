@@ -34,7 +34,7 @@
             android:layout_height="wrap_content"
             android:includeFontPadding="false"
             android:text=""
-            android:textColor="#FF7A849A"
+            android:textColor="#FF5F697A"
             android:textSize="12sp" />
     </LinearLayout>
 
@@ -181,7 +181,7 @@
             android:layout_weight="1"
             android:includeFontPadding="false"
             android:text="Plain text · UTF-8"
-            android:textColor="#FF7A849A"
+            android:textColor="#FF5F697A"
             android:textSize="12sp" />
 
         <TextView

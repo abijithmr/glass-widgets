@@ -95,7 +95,7 @@ object MonitorDraw {
             val f = fractions.getOrNull(i)
             if (f != null && f > 0f) {
                 val top = barH - barH * f.coerceIn(0f, 100f) / 100f
-                paint.shader = LinearGradient(0f, barH, 0f, top, 0xFF5CC8FF.toInt(), 0xFF9BE0FF.toInt(), Shader.TileMode.CLAMP)
+                paint.shader = LinearGradient(0f, barH, 0f, top, 0xF2FFFFFF.toInt(), 0xB3FFFFFF.toInt(), Shader.TileMode.CLAMP)
                 canvas.drawRoundRect(RectF(left, top.coerceAtMost(barH - 12f), left + barW, barH), 10f, 10f, paint)
             }
             canvas.drawText("CPU$i", left + barW / 2f, h - 4f, label)
