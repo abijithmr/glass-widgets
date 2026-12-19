@@ -13,7 +13,7 @@
         android:layout_width="24dp"
         android:layout_height="24dp"
         android:importantForAccessibility="no"
-        android:src="@drawable/ic_folder_blue" />
+        android:src="@drawable/ic_folder" />
 
     <TextView
         android:id="@+id/picker_name"

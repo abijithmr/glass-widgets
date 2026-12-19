@@ -2,16 +2,24 @@ package com.glasswidgets
 
 import android.appwidget.AppWidgetManager
 import android.content.ComponentName
+import android.net.Uri
 import android.os.Bundle
 import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import java.util.concurrent.Executors
 
 /** The home screen of the app: a live stage, look controls and the widget library. */
 class MainActivity : AppCompatActivity() {
 
     private var adapter: WidgetAdapter? = null
+
+    // The system picker needs no storage permission; only the chosen picture is shared with us.
+    private val pickPhoto = registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) importBackdrop(uri)
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -21,7 +29,8 @@ class MainActivity : AppCompatActivity() {
             all = WidgetCatalog.entries(),
             // Widgets already on the home screen pick up the new style or colour.
             onLookChanged = { Glass.refreshAll(this) },
-            onAdd = { pin(it) }
+            onAdd = { pin(it) },
+            onPickPhoto = { pickPhoto.launch(arrayOf("image/*")) }
         )
         adapter = widgetAdapter
 
@@ -46,6 +55,21 @@ class MainActivity : AppCompatActivity() {
         adapter?.refreshHeader()
         // The Scratchpad mode or font and the System Monitor look are changed outside this screen.
         adapter?.refreshOutsideLooks()
+    }
+
+    private fun importBackdrop(uri: Uri) {
+        val appContext = applicationContext
+        Executors.newSingleThreadExecutor().execute {
+            val saved = Look.saveBackdrop(appContext, uri)
+            runOnUiThread {
+                if (saved) {
+                    Glass.setScene(this, Look.scenes.indexOfFirst { it.photo })
+                    adapter?.refreshLook()
+                } else {
+                    Toast.makeText(this, R.string.photo_failed, Toast.LENGTH_LONG).show()
+                }
+            }
+        }
     }
 
     private fun pin(entry: WidgetEntry) {

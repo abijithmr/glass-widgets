@@ -66,7 +66,7 @@ class FilesGridService : RemoteViewsService() {
                 R.id.item_icon,
                 when {
                     entry.isMore -> R.drawable.ic_more
-                    entry.isDir -> R.drawable.ic_folder_blue
+                    entry.isDir -> R.drawable.ic_folder
                     else -> R.drawable.ic_file_doc
                 }
             )

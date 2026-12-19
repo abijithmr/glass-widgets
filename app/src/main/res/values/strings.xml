@@ -2,40 +2,40 @@
 <resources>
     <string name="app_name">Refract</string>
 
-    <string name="widget_glass_analog_clock">Glass Analog Clock</string>
+    <string name="widget_glass_analog_clock">Refract Analog Clock</string>
     <string name="widget_description">A transparent glass-style analog clock.</string>
-    <string name="widget_glass_digital_clock">Glass Digital Clock</string>
+    <string name="widget_glass_digital_clock">Refract Digital Clock</string>
     <string name="widget_digital_description">A glass digital clock with the date and a week strip.</string>
-    <string name="widget_glass_weather">Glass Weather</string>
+    <string name="widget_glass_weather">Refract Weather</string>
     <string name="widget_weather_description">Temperature, feels-like, high and low for your city.</string>
-    <string name="widget_glass_calendar_week">Glass Week Calendar</string>
+    <string name="widget_glass_calendar_week">Refract Week Calendar</string>
     <string name="widget_calendar_week_description">The current week with today highlighted.</string>
-    <string name="widget_glass_calendar_month">Glass Month Calendar</string>
+    <string name="widget_glass_calendar_month">Refract Month Calendar</string>
     <string name="widget_calendar_month_description">A full month grid with today highlighted.</string>
-    <string name="widget_glass_controls">Glass Controls</string>
+    <string name="widget_glass_controls">Refract Controls</string>
     <string name="widget_controls_description">Glass tiles for Wi-Fi, Bluetooth, sound, display and camera.</string>
-    <string name="widget_glass_battery">Glass Battery</string>
+    <string name="widget_glass_battery">Refract Battery</string>
     <string name="widget_battery_description">Battery level and charging state.</string>
 
-    <string name="widget_glass_clock_weather">Glass Clock &amp; Weather</string>
+    <string name="widget_glass_clock_weather">Refract Clock &amp; Weather</string>
     <string name="widget_clock_weather_description">A big time with the date and temperature underneath.</string>
-    <string name="widget_glass_sun_clock">Glass Sun Clock</string>
+    <string name="widget_glass_sun_clock">Refract Sun Clock</string>
     <string name="widget_sun_clock_description">Time, date and temperature with a sun arc showing today\'s sunset.</string>
-    <string name="widget_glass_weather_card">Glass Weather Card</string>
+    <string name="widget_glass_weather_card">Refract Weather Card</string>
     <string name="widget_weather_card_description">City, temperature, humidity, wind and feels-like, with a °C / °F switch.</string>
-    <string name="widget_glass_focus">Glass Focus</string>
+    <string name="widget_glass_focus">Refract Focus</string>
     <string name="widget_focus_description">Do Not Disturb for an hour, a day or a weekend.</string>
-    <string name="widget_glass_dock">Glass Dock</string>
+    <string name="widget_glass_dock">Refract Dock</string>
     <string name="widget_dock_description">Shortcuts to Phone, Messages, Browser, Camera and Calendar.</string>
-    <string name="widget_glass_search">Glass Search</string>
+    <string name="widget_glass_search">Refract Search</string>
     <string name="widget_search_description">A glass search bar.</string>
-    <string name="widget_glass_mini_clock">Glass Mini Clock</string>
+    <string name="widget_glass_mini_clock">Refract Mini Clock</string>
     <string name="widget_mini_clock_description">A slim pill with the time and the date.</string>
-    <string name="widget_glass_date">Glass Date</string>
+    <string name="widget_glass_date">Refract Date</string>
     <string name="widget_date_description">A square tile with the weekday, day number and month.</string>
 
     <string name="library_title">Widget library</string>
-    <string name="library_subtitle">Glass widgets for your home screen. Pick a style, preview, then add.</string>
+    <string name="library_subtitle">Widgets for your home screen. Preview, then add.</string>
     <string name="style_label">Surface</string>
     <string name="style_regular">Regular</string>
     <string name="style_dense">Dense</string>
@@ -55,14 +55,14 @@
     <string name="filter_all">All</string>
     <string name="stage_empty">None on your home screen yet</string>
 
-    <string name="widget_glass_countdown">Glass Countdown</string>
+    <string name="widget_glass_countdown">Refract Countdown</string>
     <string name="widget_countdown_description">Days left until a date you choose. Tap it to change the date.</string>
     <string name="countdown_title">New countdown</string>
     <string name="countdown_hint">Name it and pick the day to count down to.</string>
     <string name="countdown_name_hint">Name, e.g. Trip to Goa</string>
     <string name="countdown_save">Save</string>
     <string name="countdown_add_first">Add the Countdown widget to your home screen first.</string>
-    <string name="widget_glass_music">Glass Music</string>
+    <string name="widget_glass_music">Refract Music</string>
     <string name="widget_music_description">Opens your music app, with previous, play/pause and next.</string>
     <string name="bt_title">Bluetooth</string>
     <string name="bt_use">Use Bluetooth</string>
@@ -90,16 +90,16 @@
     <string name="a11y_music_prev">Previous track</string>
     <string name="a11y_music_play">Play or pause</string>
     <string name="a11y_music_next">Next track</string>
-    <string name="widget_glass_monitor">Glass System Monitor</string>
+    <string name="widget_glass_monitor">Refract System Monitor</string>
     <string name="widget_monitor_description">Live CPU, temperatures, battery, memory and storage read from your phone.</string>
-    <string name="widget_glass_music_card">Glass Music Card</string>
+    <string name="widget_glass_music_card">Refract Music Card</string>
     <string name="widget_music_card_description">Cover, song, time and controls for whatever is playing.</string>
-    <string name="widget_glass_control_center">Glass Quick Panel</string>
+    <string name="widget_glass_control_center">Refract Quick Panel</string>
     <string name="widget_control_center_description">Focus, torch, airplane mode and a music card in one panel.</string>
     <string name="a11y_torch">Torch</string>
     <string name="a11y_airplane">Airplane mode settings</string>
-    <string name="widget_glass_files">Glass Files</string>
-    <string name="widget_glass_scratch">Glass Scratchpad</string>
+    <string name="widget_glass_files">Refract Files</string>
+    <string name="widget_glass_scratch">Refract Scratchpad</string>
     <string name="widget_scratch_description">A plain white text pad. Write a note, then save it as a .txt file.</string>
     <string name="widget_files_description">Your pinned folders and their contents, one tap away.</string>
     <string name="a11y_alarm">Alarm clock</string>
@@ -199,4 +199,8 @@
     <string name="t_humidity">Humidity</string>
     <string name="t_wind">Wind</string>
     <string name="t_feels_like">Feels like</string>
+
+    <string name="customize">Customize</string>
+    <string name="customize_done">Done</string>
+    <string name="photo_failed">Couldn\'t use that photo</string>
 </resources>

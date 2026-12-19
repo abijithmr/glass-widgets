@@ -78,7 +78,10 @@ object Glass {
     fun sceneIndex(context: Context): Int =
         prefs(context).getInt(KEY_SCENE, 0).coerceIn(0, Look.scenes.lastIndex)
 
-    fun scene(context: Context): Look.Scene = Look.scenes[sceneIndex(context)]
+    fun scene(context: Context): Look.Scene {
+        val scene = Look.scenes[sceneIndex(context)]
+        return if (scene.photo && !Look.hasPhoto(context)) Look.scenes[0] else scene
+    }
 
     fun setScene(context: Context, index: Int) {
         prefs(context).edit().putInt(KEY_SCENE, index).apply()

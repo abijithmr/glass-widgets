@@ -28,10 +28,12 @@ import java.util.concurrent.Executors
 class WidgetAdapter(
     private val all: List<WidgetEntry>,
     private val onLookChanged: () -> Unit,
-    private val onAdd: (WidgetEntry) -> Unit
+    private val onAdd: (WidgetEntry) -> Unit,
+    private val onPickPhoto: () -> Unit
 ) : RecyclerView.Adapter<RecyclerView.ViewHolder>() {
 
     private var filter: Category? = null
+    private var lookOpen = false
     private var visible: List<WidgetEntry> = all
 
     // Previews are built once, off the main thread, and reused while scrolling. Building them
@@ -44,6 +46,8 @@ class WidgetAdapter(
         val stage: View = view.findViewById(R.id.stage)
         val stageSub: TextView = view.findViewById(R.id.stage_sub)
         val stagePreview: FrameLayout = view.findViewById(R.id.stage_preview)
+        val lookPanel: View = view.findViewById(R.id.look_panel)
+        val customize: MaterialButton = view.findViewById(R.id.btn_customize)
         val styleGroup: MaterialButtonToggleGroup = view.findViewById(R.id.style_group)
         val sceneRow: LinearLayout = view.findViewById(R.id.scene_row)
         val sceneName: TextView = view.findViewById(R.id.scene_name)
@@ -130,7 +134,13 @@ class WidgetAdapter(
         val scene = Glass.scene(context)
 
         // Stage
-        h.stage.background = Look.sceneDrawable(scene, 28f * density)
+        h.stage.background = Look.sceneDrawable(context, scene, 28f * density)
+        h.lookPanel.visibility = if (lookOpen) View.VISIBLE else View.GONE
+        h.customize.setText(if (lookOpen) R.string.customize_done else R.string.customize)
+        h.customize.setOnClickListener {
+            lookOpen = !lookOpen
+            notifyItemChanged(0)
+        }
         val placed = Glass.providers.count { Glass.hasInstances(context, it) }
         h.stageSub.text = if (placed == 0) {
             context.getString(R.string.stage_empty)
@@ -169,12 +179,26 @@ class WidgetAdapter(
             selected = Glass.sceneIndex(context),
             nameOf = { Look.scenes[it].name },
             fill = { i ->
-                GradientDrawable(GradientDrawable.Orientation.TL_BR, Look.scenes[i].colors)
-                    .apply { shape = GradientDrawable.OVAL }
+                val option = Look.scenes[i]
+                if (option.photo && !Look.hasPhoto(context)) {
+                    // No photo chosen yet: an empty dashed circle that opens the picker
+                    GradientDrawable().apply {
+                        shape = GradientDrawable.OVAL
+                        setColor(0xFF202328.toInt())
+                        setStroke((1.5f * density).toInt(), 0xFFA6ABB3.toInt(), 3f * density, 3f * density)
+                    }
+                } else {
+                    Look.sceneDrawable(context, option, 0f, oval = true)
+                }
             },
             onPick = { i ->
-                Glass.setScene(context, i)
-                lookChanged()
+                // Choosing Photo with none saved, or tapping it again, opens the picker
+                if (Look.scenes[i].photo && (!Look.hasPhoto(context) || Glass.sceneIndex(context) == i)) {
+                    onPickPhoto()
+                } else {
+                    Glass.setScene(context, i)
+                    lookChanged()
+                }
             }
         )
 
@@ -275,7 +299,7 @@ class WidgetAdapter(
         val context = holder.itemView.context
         val density = context.resources.displayMetrics.density
 
-        holder.previewHolder.background = Look.sceneDrawable(Glass.scene(context), 16f * density)
+        holder.previewHolder.background = Look.sceneDrawable(context, Glass.scene(context), 16f * density)
         holder.title.text = entry.title
         holder.size.text = entry.sizeLabel
         holder.description.text = entry.description
