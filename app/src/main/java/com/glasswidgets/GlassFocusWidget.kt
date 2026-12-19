@@ -64,7 +64,7 @@ class GlassFocusWidget : AppWidgetProvider() {
 
             // Shortcut circles
             listOf(R.id.focus_alarm, R.id.focus_bell, R.id.focus_airplane).forEach {
-                Glass.applyTile(context, views, it)
+                Glass.applyControl(views, it)
             }
             views.setContentDescription(
                 R.id.focus_moon,
@@ -74,7 +74,7 @@ class GlassFocusWidget : AppWidgetProvider() {
                 views.setInt(R.id.focus_moon, "setBackgroundResource", R.drawable.glass_circle_on)
                 views.setInt(R.id.focus_moon_icon, "setColorFilter", Glass.TODAY_TEXT)
             } else {
-                Glass.applyTile(context, views, R.id.focus_moon)
+                Glass.applyControl(views, R.id.focus_moon)
                 views.setInt(R.id.focus_moon_icon, "setColorFilter", 0xFFFFFFFF.toInt())
             }
 

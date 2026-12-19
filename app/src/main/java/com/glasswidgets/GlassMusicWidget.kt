@@ -24,7 +24,7 @@ class GlassMusicWidget : AppWidgetProvider() {
         fun create(context: Context, preview: Boolean = false): RemoteViews {
             val views = RemoteViews(context.packageName, R.layout.widget_glass_music)
             Glass.applyCard(context, views, R.id.widget_root)
-            Glass.applyTile(context, views, R.id.music_art)
+            Glass.applyInset(views, R.id.music_art)
             NowPlaying.bind(
                 context, views,
                 NowPlaying.Ids(

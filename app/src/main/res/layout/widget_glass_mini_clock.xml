@@ -17,12 +17,8 @@
         android:format12Hour="h:mm"
         android:format24Hour="HH:mm"
         android:includeFontPadding="false"
-        android:textColor="#FFFFFFFF"
-        android:textSize="32sp"
-        android:shadowColor="#66000000"
-        android:shadowDx="0"
-        android:shadowDy="1"
-        android:shadowRadius="3" />
+        android:textColor="@color/glass_text"
+        android:textSize="32sp" />
 
     <FrameLayout
         android:layout_width="0dp"
@@ -35,11 +31,7 @@
         android:format12Hour="EEE, d MMM"
         android:format24Hour="EEE, d MMM"
         android:includeFontPadding="false"
-        android:textColor="#E6FFFFFF"
-        android:textSize="14sp"
-        android:shadowColor="#66000000"
-        android:shadowDx="0"
-        android:shadowDy="1"
-        android:shadowRadius="3" />
+        android:textColor="@color/glass_text_2"
+        android:textSize="14sp" />
 
 </LinearLayout>

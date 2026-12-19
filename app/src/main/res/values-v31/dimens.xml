@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+: cards use the launcher's own widget corner radius so they sit
+         naturally beside other widgets. -->
+    <dimen name="radius_lg">@android:dimen/system_app_widget_background_radius</dimen>
+</resources>

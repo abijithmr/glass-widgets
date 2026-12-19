@@ -26,13 +26,9 @@
                     android:layout_weight="1"
                     android:letterSpacing="0.1"
                     android:text="CPU CORES"
-                    android:textColor="#FFFFFFFF"
+                    android:textColor="@color/glass_text"
                     android:textSize="11sp"
-                    android:textStyle="bold"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textStyle="bold" />
 
                 <TextView
                     android:id="@+id/me_head"
@@ -40,12 +36,8 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:text=""
-                    android:textColor="#D9FFFFFF"
-                    android:textSize="11sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="11sp" />
         </LinearLayout>
 
         <ImageView
@@ -98,12 +90,8 @@
                     android:fontFamily="sans-serif-medium"
                     android:maxLines="1"
                     android:text="--"
-                    android:textColor="#FFFFFFFF"
-                    android:textSize="14sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text"
+                    android:textSize="14sp" />
             </LinearLayout>
             <LinearLayout
                 android:layout_width="0dp"
@@ -137,12 +125,8 @@
                     android:fontFamily="sans-serif-medium"
                     android:maxLines="1"
                     android:text="--"
-                    android:textColor="#FFFFFFFF"
-                    android:textSize="14sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text"
+                    android:textSize="14sp" />
             </LinearLayout>
             <LinearLayout
                 android:layout_width="0dp"
@@ -176,12 +160,8 @@
                     android:fontFamily="sans-serif-medium"
                     android:maxLines="1"
                     android:text="--"
-                    android:textColor="#FFFFFFFF"
-                    android:textSize="14sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text"
+                    android:textSize="14sp" />
             </LinearLayout>
             <LinearLayout
                 android:layout_width="0dp"
@@ -215,12 +195,8 @@
                     android:fontFamily="sans-serif-medium"
                     android:maxLines="1"
                     android:text="--"
-                    android:textColor="#FFFFFFFF"
-                    android:textSize="14sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text"
+                    android:textSize="14sp" />
             </LinearLayout>
         </LinearLayout>
     </LinearLayout>

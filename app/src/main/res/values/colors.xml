@@ -8,4 +8,10 @@
     <color name="accent_container">#17414A</color>
     <color name="text_primary">#EAF2F5</color>
     <color name="text_secondary">#8FA2AE</color>
+
+    <!-- Text on glass: three steps, each 4.5:1 or better on the Regular card over a white wallpaper -->
+    <color name="glass_text">#FFFFFFFF</color>
+    <color name="glass_text_2">#E6FFFFFF</color>
+    <color name="glass_text_3">#CCFFFFFF</color>
+    <color name="glass_dim">#99FFFFFF</color>
 </resources>

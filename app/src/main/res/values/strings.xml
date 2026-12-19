@@ -34,12 +34,11 @@
     <string name="widget_glass_date">Glass Date</string>
     <string name="widget_date_description">A square tile with the weekday, day number and month.</string>
 
-    <string name="style_clear">Clear</string>
     <string name="library_title">Widget library</string>
     <string name="library_subtitle">Glass widgets for your home screen. Pick a style, preview, then add.</string>
-    <string name="style_label">Glass style</string>
-    <string name="style_frosted">Frosted</string>
-    <string name="style_smoked">Smoked</string>
+    <string name="style_label">Surface</string>
+    <string name="style_regular">Regular</string>
+    <string name="style_dense">Dense</string>
     <string name="add_to_home">Add to home screen</string>
     <string name="choose_city">Choose city</string>
     <string name="pin_not_supported">Your launcher can\'t add widgets from here. Long-press the home screen and choose Widgets instead.</string>

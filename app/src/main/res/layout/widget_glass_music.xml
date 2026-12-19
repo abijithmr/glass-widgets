@@ -29,7 +29,7 @@
                     android:id="@+id/music_art"
                     android:layout_width="48dp"
                     android:layout_height="48dp"
-                    android:background="@drawable/glass_tile"
+                    android:background="@drawable/glass_inset"
                     android:gravity="center"
                     android:orientation="horizontal">
 
@@ -66,12 +66,8 @@
                     android:includeFontPadding="false"
                     android:maxLines="1"
                     android:text="Music"
-                    android:textColor="#FFFFFFFF"
-                    android:textSize="17sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text"
+                    android:textSize="17sp" />
 
                 <TextView
                     android:id="@+id/music_sub"
@@ -82,12 +78,8 @@
                     android:includeFontPadding="false"
                     android:maxLines="1"
                     android:text="Tap to open"
-                    android:textColor="#D9FFFFFF"
-                    android:textSize="12sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="12sp" />
             </LinearLayout>
         </LinearLayout>
 

@@ -22,12 +22,8 @@
             android:includeFontPadding="false"
             android:maxLines="1"
             android:text="Birthday"
-            android:textColor="#E6FFFFFF"
-            android:textSize="15sp"
-            android:shadowColor="#66000000"
-            android:shadowDx="0"
-            android:shadowDy="1"
-            android:shadowRadius="3" />
+            android:textColor="@color/glass_text_2"
+            android:textSize="15sp" />
 
         <TextView
             android:id="@+id/countdown_days"
@@ -41,11 +37,7 @@
             android:includeFontPadding="false"
             android:maxLines="1"
             android:text="18"
-            android:textColor="#FFFFFFFF"
-            android:shadowColor="#66000000"
-            android:shadowDx="0"
-            android:shadowDy="1"
-            android:shadowRadius="3" />
+            android:textColor="@color/glass_text" />
 
         <TextView
             android:id="@+id/countdown_unit"
@@ -55,12 +47,8 @@
             android:includeFontPadding="false"
             android:maxLines="1"
             android:text="days left"
-            android:textColor="#CCFFFFFF"
-            android:textSize="14sp"
-            android:shadowColor="#66000000"
-            android:shadowDx="0"
-            android:shadowDy="1"
-            android:shadowRadius="3" />
+            android:textColor="@color/glass_text_3"
+            android:textSize="14sp" />
 
         <TextView
             android:id="@+id/countdown_date"
@@ -71,12 +59,8 @@
             android:includeFontPadding="false"
             android:maxLines="1"
             android:text="18 Nov 2026"
-            android:textColor="#CCFFFFFF"
-            android:textSize="12sp"
-            android:shadowColor="#66000000"
-            android:shadowDx="0"
-            android:shadowDy="1"
-            android:shadowRadius="3" />
+            android:textColor="@color/glass_text_3"
+            android:textSize="12sp" />
 
     </LinearLayout>
 

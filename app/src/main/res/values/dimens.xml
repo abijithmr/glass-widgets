@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- One radius scale for every surface. Only the card radius follows the launcher. -->
+    <dimen name="radius_xs">10dp</dimen>
+    <dimen name="radius_sm">16dp</dimen>
+    <dimen name="radius_md">22dp</dimen>
+    <dimen name="radius_lg">28dp</dimen>
+    <dimen name="radius_pill">100dp</dimen>
+</resources>

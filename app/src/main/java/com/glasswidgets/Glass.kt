@@ -12,14 +12,16 @@ import android.widget.RemoteViews
 import java.util.Calendar
 
 /**
- * Shared helpers for every widget: the Frosted / Smoked style switch,
+ * Shared helpers for every widget: the Regular / Dense surface switch,
  * refreshing widgets, click intents and the Mon-Sun week strip.
  */
 object Glass {
 
-    const val STYLE_FROSTED = 0
-    const val STYLE_SMOKED = 1
-    const val STYLE_CLEAR = 2
+    /** The normal translucent surface. */
+    const val STYLE_REGULAR = 0
+
+    /** The same surface, almost opaque, for busy or very light wallpapers. */
+    const val STYLE_DENSE = 1
 
     private const val PREFS = "glass_prefs"
     private const val KEY_STYLE = "style"
@@ -30,10 +32,10 @@ object Glass {
     val TODAY_TEXT: Int = 0xFF14202A.toInt()
 
     /** Text colour for ordinary labels on glass. */
-    val OTHER_TEXT: Int = 0xD9FFFFFF.toInt()
+    val OTHER_TEXT: Int = 0xE6FFFFFF.toInt()
 
     /** Text colour for days outside the current month. */
-    val DIM_TEXT: Int = 0x4DFFFFFF
+    val DIM_TEXT: Int = 0x99FFFFFF.toInt()
 
     val DAY_IDS: IntArray = intArrayOf(
         R.id.day_0, R.id.day_1, R.id.day_2, R.id.day_3, R.id.day_4, R.id.day_5, R.id.day_6
@@ -65,7 +67,9 @@ object Glass {
     fun prefs(context: Context): SharedPreferences =
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
-    fun style(context: Context): Int = prefs(context).getInt(KEY_STYLE, STYLE_FROSTED)
+    /** Saved values from the old Frosted, Smoked and Clear styles all map to Regular, except Smoked (1) which was the denser one. */
+    fun style(context: Context): Int =
+        if (prefs(context).getInt(KEY_STYLE, STYLE_REGULAR) == STYLE_DENSE) STYLE_DENSE else STYLE_REGULAR
 
     fun setStyle(context: Context, style: Int) {
         prefs(context).edit().putInt(KEY_STYLE, style).apply()
@@ -95,24 +99,26 @@ object Glass {
         views.setTextColor(viewId, TODAY_TEXT)
     }
 
-    /** Glass background for a card-shaped widget. */
+    /** Surface for a card-shaped widget. */
     fun applyCard(context: Context, views: RemoteViews, viewId: Int) {
-        val res = when (style(context)) {
-            STYLE_SMOKED -> R.drawable.glass_bg_smoked
-            STYLE_CLEAR -> R.drawable.glass_bg_clear
-            else -> R.drawable.glass_bg
-        }
+        val res = if (style(context) == STYLE_DENSE) R.drawable.glass_bg_dense else R.drawable.glass_bg
         views.setInt(viewId, "setBackgroundResource", res)
     }
 
-    /** Glass background for a round or pill-shaped tile. */
+    /** Surface for a round tile or pill that sits directly on the wallpaper. */
     fun applyTile(context: Context, views: RemoteViews, viewId: Int) {
-        val res = when (style(context)) {
-            STYLE_SMOKED -> R.drawable.glass_tile_smoked
-            STYLE_CLEAR -> R.drawable.glass_tile_clear
-            else -> R.drawable.glass_tile
-        }
+        val res = if (style(context) == STYLE_DENSE) R.drawable.glass_tile_dense else R.drawable.glass_tile
         views.setInt(viewId, "setBackgroundResource", res)
+    }
+
+    /** A control (button or pill) that sits on a card. The card carries the density. */
+    fun applyControl(views: RemoteViews, viewId: Int) {
+        views.setInt(viewId, "setBackgroundResource", R.drawable.glass_control)
+    }
+
+    /** A flat area inside a card: no rim, so glass is never stacked on glass. */
+    fun applyInset(views: RemoteViews, viewId: Int) {
+        views.setInt(viewId, "setBackgroundResource", R.drawable.glass_inset)
     }
 
     /** Ask every instance of one widget to redraw. */

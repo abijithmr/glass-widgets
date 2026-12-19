@@ -37,12 +37,8 @@
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
                     android:text=""
-                    android:textColor="#CCFFFFFF"
-                    android:textSize="11sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_3"
+                    android:textSize="11sp" />
         </LinearLayout>
 
         <FrameLayout
@@ -298,12 +294,8 @@
                     android:fontFamily="monospace"
                     android:maxLines="1"
                     android:text=""
-                    android:textColor="#CCFFFFFF"
-                    android:textSize="11sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_3"
+                    android:textSize="11sp" />
                 <TextView
                 android:id="@+id/mt_f2"
                     android:layout_width="match_parent"
@@ -314,12 +306,8 @@
                     android:fontFamily="monospace"
                     android:maxLines="1"
                     android:text=""
-                    android:textColor="#CCFFFFFF"
-                    android:textSize="11sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_3"
+                    android:textSize="11sp" />
                 <TextView
                 android:id="@+id/mt_f3"
                     android:layout_width="match_parent"
@@ -330,11 +318,7 @@
                     android:fontFamily="monospace"
                     android:maxLines="1"
                     android:text=""
-                    android:textColor="#CCFFFFFF"
-                    android:textSize="11sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_3"
+                    android:textSize="11sp" />
     </LinearLayout>
 </FrameLayout>

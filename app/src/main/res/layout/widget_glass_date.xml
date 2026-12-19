@@ -19,12 +19,8 @@
             android:format12Hour="EEEE"
             android:format24Hour="EEEE"
             android:includeFontPadding="false"
-            android:textColor="#E6FFFFFF"
-            android:textSize="15sp"
-            android:shadowColor="#66000000"
-            android:shadowDx="0"
-            android:shadowDy="1"
-            android:shadowRadius="3" />
+            android:textColor="@color/glass_text_2"
+            android:textSize="15sp" />
 
         <TextClock
             android:layout_width="wrap_content"
@@ -33,12 +29,8 @@
             android:format12Hour="d"
             android:format24Hour="d"
             android:includeFontPadding="false"
-            android:textColor="#FFFFFFFF"
-            android:textSize="56sp"
-            android:shadowColor="#66000000"
-            android:shadowDx="0"
-            android:shadowDy="1"
-            android:shadowRadius="3" />
+            android:textColor="@color/glass_text"
+            android:textSize="56sp" />
 
         <TextClock
             android:layout_width="wrap_content"
@@ -46,12 +38,8 @@
             android:format12Hour="MMMM yyyy"
             android:format24Hour="MMMM yyyy"
             android:includeFontPadding="false"
-            android:textColor="#D9FFFFFF"
-            android:textSize="13sp"
-            android:shadowColor="#66000000"
-            android:shadowDx="0"
-            android:shadowDy="1"
-            android:shadowRadius="3" />
+            android:textColor="@color/glass_text_2"
+            android:textSize="13sp" />
 
     </LinearLayout>
 

@@ -19,11 +19,7 @@
             android:format12Hour="hh:mm"
             android:format24Hour="HH:mm"
             android:includeFontPadding="false"
-            android:shadowColor="#8C000000"
-            android:shadowDx="0"
-            android:shadowDy="2"
-            android:shadowRadius="8"
-            android:textColor="#FFFFFFFF"
+            android:textColor="@color/glass_text"
             android:textSize="68sp"
             android:fontFamily="sans-serif-medium" />
 
@@ -40,11 +36,7 @@
                 android:format12Hour="EEE, MMM d"
                 android:format24Hour="EEE, MMM d"
                 android:includeFontPadding="false"
-                android:shadowColor="#8C000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="5"
-                android:textColor="#FFFFFFFF"
+                android:textColor="@color/glass_text"
                 android:textSize="16sp"
                 android:fontFamily="sans-serif-medium" />
 
@@ -62,11 +54,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="4dp"
                 android:includeFontPadding="false"
-                android:shadowColor="#8C000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="5"
-                android:textColor="#FFFFFFFF"
+                android:textColor="@color/glass_text"
                 android:textSize="16sp"
                 android:fontFamily="sans-serif-medium" />
         </LinearLayout>

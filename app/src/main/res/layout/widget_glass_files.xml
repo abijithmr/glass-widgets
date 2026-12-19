@@ -44,12 +44,8 @@
                     android:includeFontPadding="false"
                     android:maxLines="1"
                     android:text="Recent"
-                    android:textColor="#F2FFFFFF"
-                    android:textSize="13sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="13sp" />
             </LinearLayout>
 
             <TextView
@@ -61,12 +57,8 @@
                 android:layout_marginBottom="6dp"
                 android:includeFontPadding="false"
                 android:text="Pinned"
-                android:textColor="#CCFFFFFF"
-                android:textSize="11sp"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:textColor="@color/glass_text_3"
+                android:textSize="11sp" />
 
             <LinearLayout
                 android:id="@+id/rail_row_0"
@@ -93,12 +85,8 @@
                     android:ellipsize="end"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#F2FFFFFF"
-                    android:textSize="13sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="13sp" />
             </LinearLayout>
 
             <LinearLayout
@@ -126,12 +114,8 @@
                     android:ellipsize="end"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#F2FFFFFF"
-                    android:textSize="13sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="13sp" />
             </LinearLayout>
 
             <LinearLayout
@@ -159,12 +143,8 @@
                     android:ellipsize="end"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#F2FFFFFF"
-                    android:textSize="13sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="13sp" />
             </LinearLayout>
 
             <LinearLayout
@@ -192,12 +172,8 @@
                     android:ellipsize="end"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#F2FFFFFF"
-                    android:textSize="13sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="13sp" />
             </LinearLayout>
 
             <LinearLayout
@@ -225,12 +201,8 @@
                     android:ellipsize="end"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#F2FFFFFF"
-                    android:textSize="13sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="13sp" />
             </LinearLayout>
 
             <LinearLayout
@@ -258,12 +230,8 @@
                     android:ellipsize="end"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#F2FFFFFF"
-                    android:textSize="13sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="13sp" />
             </LinearLayout>
 
             <LinearLayout
@@ -291,12 +259,8 @@
                     android:includeFontPadding="false"
                     android:maxLines="1"
                     android:text="Search"
-                    android:textColor="#CCFFFFFF"
-                    android:textSize="13sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_3"
+                    android:textSize="13sp" />
             </LinearLayout>
 
             <LinearLayout
@@ -324,12 +288,8 @@
                     android:includeFontPadding="false"
                     android:maxLines="1"
                     android:text="Pin folder"
-                    android:textColor="#CCFFFFFF"
-                    android:textSize="13sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_3"
+                    android:textSize="13sp" />
             </LinearLayout>
         </LinearLayout>
 
@@ -377,12 +337,8 @@
                         android:fontFamily="sans-serif-medium"
                         android:includeFontPadding="false"
                         android:maxLines="1"
-                        android:textColor="#FFFFFFFF"
-                        android:textSize="17sp"
-                        android:shadowColor="#66000000"
-                        android:shadowDx="0"
-                        android:shadowDy="1"
-                        android:shadowRadius="3" />
+                        android:textColor="@color/glass_text"
+                        android:textSize="17sp" />
 
                     <TextView
                         android:id="@+id/files_sort_label"
@@ -392,12 +348,8 @@
                         android:ellipsize="end"
                         android:includeFontPadding="false"
                         android:maxLines="1"
-                        android:textColor="#CCFFFFFF"
-                        android:textSize="11sp"
-                        android:shadowColor="#66000000"
-                        android:shadowDx="0"
-                        android:shadowDy="1"
-                        android:shadowRadius="3" />
+                        android:textColor="@color/glass_text_3"
+                        android:textSize="11sp" />
                 </LinearLayout>
 
                 <ImageView
@@ -447,12 +399,8 @@
                     android:gravity="center"
                     android:padding="12dp"
                     android:text="Pinned folders open here"
-                    android:textColor="#CCFFFFFF"
-                    android:textSize="14sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_3"
+                    android:textSize="14sp" />
             </FrameLayout>
         </LinearLayout>
     </LinearLayout>

@@ -8,5 +8,5 @@
         android:endColor="#1F5F6B"
         android:startColor="#2E5FB8"
         android:type="linear" />
-    <corners android:radius="16dp" />
+    <corners android:radius="@dimen/radius_sm" />
 </shape>

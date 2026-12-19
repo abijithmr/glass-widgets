@@ -147,24 +147,16 @@ class WidgetAdapter(
             Log.e("GlassWidgets", "Stage preview failed", e)
         }
 
-        // Glass style
+        // Surface: Regular or Dense
         h.styleGroup.clearOnButtonCheckedListeners()
         h.styleGroup.check(
-            when (Glass.style(context)) {
-                Glass.STYLE_SMOKED -> R.id.btn_smoked
-                Glass.STYLE_CLEAR -> R.id.btn_clear
-                else -> R.id.btn_frosted
-            }
+            if (Glass.style(context) == Glass.STYLE_DENSE) R.id.btn_dense else R.id.btn_regular
         )
         h.styleGroup.addOnButtonCheckedListener { _, checkedId, isChecked ->
             if (!isChecked) return@addOnButtonCheckedListener
             Glass.setStyle(
                 context,
-                when (checkedId) {
-                    R.id.btn_smoked -> Glass.STYLE_SMOKED
-                    R.id.btn_clear -> Glass.STYLE_CLEAR
-                    else -> Glass.STYLE_FROSTED
-                }
+                if (checkedId == R.id.btn_dense) Glass.STYLE_DENSE else Glass.STYLE_REGULAR
             )
             lookChanged()
         }

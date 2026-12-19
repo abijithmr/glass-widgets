@@ -31,12 +31,8 @@
                     android:ellipsize="end"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#D9FFFFFF"
-                    android:textSize="12sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="12sp" />
 
                 <TextClock
                     android:layout_width="wrap_content"
@@ -46,12 +42,8 @@
                     android:format24Hour="EEEE d, MMM yyyy"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#E6FFFFFF"
-                    android:textSize="13sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="13sp" />
 
                 <TextView
                     android:id="@+id/weather_temp"
@@ -60,12 +52,8 @@
                     android:fontFamily="sans-serif-medium"
                     android:includeFontPadding="false"
                     android:text="--°C"
-                    android:textColor="#FFFFFFFF"
-                    android:textSize="34sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text"
+                    android:textSize="34sp" />
 
             </LinearLayout>
 
@@ -91,12 +79,8 @@
                     android:layout_marginTop="4dp"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#E6FFFFFF"
-                    android:textSize="12sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="12sp" />
 
                 <LinearLayout
                     android:layout_width="wrap_content"
@@ -109,11 +93,7 @@
                         style="@style/GlassChip"
                         android:paddingTop="3dp"
                         android:paddingBottom="3dp"
-                        android:textSize="11sp"
-                        android:shadowColor="#66000000"
-                        android:shadowDx="0"
-                        android:shadowDy="1"
-                        android:shadowRadius="3" />
+                        android:textSize="11sp" />
 
                     <TextView
                         android:id="@+id/weather_low"
@@ -121,11 +101,7 @@
                         android:layout_marginStart="6dp"
                         android:paddingTop="3dp"
                         android:paddingBottom="3dp"
-                        android:textSize="11sp"
-                        android:shadowColor="#66000000"
-                        android:shadowDx="0"
-                        android:shadowDy="1"
-                        android:shadowRadius="3" />
+                        android:textSize="11sp" />
 
                 </LinearLayout>
 
@@ -144,65 +120,37 @@
             <TextView
                 android:id="@+id/day_0"
                 style="@style/GlassDay"
-                android:text="MON"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:text="MON" />
 
             <TextView
                 android:id="@+id/day_1"
                 style="@style/GlassDay"
-                android:text="TUE"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:text="TUE" />
 
             <TextView
                 android:id="@+id/day_2"
                 style="@style/GlassDay"
-                android:text="WED"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:text="WED" />
 
             <TextView
                 android:id="@+id/day_3"
                 style="@style/GlassDay"
-                android:text="THU"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:text="THU" />
 
             <TextView
                 android:id="@+id/day_4"
                 style="@style/GlassDay"
-                android:text="FRI"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:text="FRI" />
 
             <TextView
                 android:id="@+id/day_5"
                 style="@style/GlassDay"
-                android:text="SAT"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:text="SAT" />
 
             <TextView
                 android:id="@+id/day_6"
                 style="@style/GlassDay"
-                android:text="SUN"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:text="SUN" />
 
         </LinearLayout>
 

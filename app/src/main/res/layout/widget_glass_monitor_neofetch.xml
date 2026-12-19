@@ -46,12 +46,8 @@
                     android:fontFamily="monospace"
                     android:gravity="center"
                     android:text=""
-                    android:textColor="#CCFFFFFF"
-                    android:textSize="11sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_3"
+                    android:textSize="11sp" />
 
                 <TextView
                     android:id="@+id/nf_time"
@@ -61,12 +57,8 @@
                     android:layout_marginTop="3dp"
                     android:fontFamily="monospace"
                     android:text=""
-                    android:textColor="#CCFFFFFF"
-                    android:textSize="11sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_3"
+                    android:textSize="11sp" />
         </LinearLayout>
 
         <LinearLayout

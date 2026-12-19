@@ -24,9 +24,9 @@ class GlassControlCenterWidget : AppWidgetProvider() {
         fun create(context: Context, preview: Boolean = false): RemoteViews {
             val views = RemoteViews(context.packageName, R.layout.widget_glass_control_center)
             Glass.applyCard(context, views, R.id.widget_root)
-            Glass.applyCard(context, views, R.id.cc_card)
-            Glass.applyTile(context, views, R.id.cc_focus)
-            Glass.applyTile(context, views, R.id.cc_art)
+            Glass.applyInset(views, R.id.cc_card)
+            Glass.applyControl(views, R.id.cc_focus)
+            Glass.applyInset(views, R.id.cc_art)
 
             // Focus (Do Not Disturb)
             val focusOn = !preview && FocusController.activeChoice(context) >= 0
@@ -43,7 +43,7 @@ class GlassControlCenterWidget : AppWidgetProvider() {
                 views.setInt(R.id.cc_moon, "setBackgroundResource", R.drawable.glass_circle_on)
                 views.setInt(R.id.cc_moon_icon, "setColorFilter", Glass.TODAY_TEXT)
             } else {
-                Glass.applyTile(context, views, R.id.cc_moon)
+                Glass.applyInset(views, R.id.cc_moon)
                 views.setInt(R.id.cc_moon_icon, "setColorFilter", 0xFFFFFFFF.toInt())
             }
             views.setOnClickPendingIntent(
@@ -66,7 +66,7 @@ class GlassControlCenterWidget : AppWidgetProvider() {
                 views.setInt(R.id.cc_torch, "setBackgroundResource", R.drawable.glass_circle_on)
                 views.setInt(R.id.cc_torch_icon, "setColorFilter", Glass.TODAY_TEXT)
             } else {
-                Glass.applyTile(context, views, R.id.cc_torch)
+                Glass.applyControl(views, R.id.cc_torch)
                 views.setInt(R.id.cc_torch_icon, "setColorFilter", 0xFFFFFFFF.toInt())
             }
             views.setOnClickPendingIntent(
@@ -78,7 +78,7 @@ class GlassControlCenterWidget : AppWidgetProvider() {
             )
 
             // Airplane mode (Android only lets the system flip it, so this opens its screen)
-            Glass.applyTile(context, views, R.id.cc_airplane)
+            Glass.applyControl(views, R.id.cc_airplane)
             views.setOnClickPendingIntent(
                 R.id.cc_airplane,
                 Glass.activity(context, Intent(Settings.ACTION_AIRPLANE_MODE_SETTINGS), 82)

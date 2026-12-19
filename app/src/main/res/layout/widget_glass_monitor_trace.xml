@@ -13,17 +13,9 @@
 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
     <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
         android:includeFontPadding="false" android:letterSpacing="0.08" android:text="SYSTEM · LAST 5 MIN"
-        android:textColor="#FFFFFFFF" android:textSize="12sp" android:textStyle="bold"
-        android:shadowColor="#66000000"
-        android:shadowDx="0"
-        android:shadowDy="1"
-        android:shadowRadius="3" />
+        android:textColor="@color/glass_text" android:textSize="12sp" android:textStyle="bold" />
     <TextView android:id="@+id/mr_updated" android:layout_width="wrap_content" android:layout_height="wrap_content"
-        android:includeFontPadding="false" android:text="" android:textColor="#D9FFFFFF" android:textSize="11sp"
-        android:shadowColor="#66000000"
-        android:shadowDx="0"
-        android:shadowDy="1"
-        android:shadowRadius="3" />
+        android:includeFontPadding="false" android:text="" android:textColor="@color/glass_text_2" android:textSize="11sp" />
 </LinearLayout>
 <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
     android:layout_marginTop="6dp" android:orientation="vertical">
@@ -32,11 +24,7 @@
             android:includeFontPadding="false" android:letterSpacing="0.1" android:text="CPU LOAD" android:textColor="#FF5CC8FF"
             android:textSize="11sp" android:textStyle="bold" />
         <TextView android:id="@+id/mr_cpu" android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:includeFontPadding="false" android:text="--" android:textColor="#FFFFFFFF" android:textSize="18sp" android:textStyle="bold"
-            android:shadowColor="#66000000"
-            android:shadowDx="0"
-            android:shadowDy="1"
-            android:shadowRadius="3" />
+            android:includeFontPadding="false" android:text="--" android:textColor="@color/glass_text" android:textSize="18sp" android:textStyle="bold" />
     </LinearLayout>
     <ImageView android:id="@+id/mr_cpu_chart" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
         android:importantForAccessibility="no" android:scaleType="fitXY" />
@@ -48,11 +36,7 @@
             android:includeFontPadding="false" android:letterSpacing="0.1" android:text="TEMPERATURE" android:textColor="#FFFF8A5B"
             android:textSize="11sp" android:textStyle="bold" />
         <TextView android:id="@+id/mr_temp" android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:includeFontPadding="false" android:text="--" android:textColor="#FFFFFFFF" android:textSize="18sp" android:textStyle="bold"
-            android:shadowColor="#66000000"
-            android:shadowDx="0"
-            android:shadowDy="1"
-            android:shadowRadius="3" />
+            android:includeFontPadding="false" android:text="--" android:textColor="@color/glass_text" android:textSize="18sp" android:textStyle="bold" />
     </LinearLayout>
     <ImageView android:id="@+id/mr_temp_chart" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
         android:importantForAccessibility="no" android:scaleType="fitXY" />
@@ -65,11 +49,7 @@
         android:letterSpacing="0.1" android:text="BATT" android:textColor="#FF6FD38B" android:textSize="11sp" android:textStyle="bold" />
     <TextView android:id="@+id/mr_batt" android:layout_width="wrap_content" android:layout_height="wrap_content"
         android:layout_marginTop="1dp" android:includeFontPadding="false" android:maxLines="1" android:text="--"
-        android:textColor="#FFFFFFFF" android:textSize="14sp" android:textStyle="bold"
-        android:shadowColor="#66000000"
-        android:shadowDx="0"
-        android:shadowDy="1"
-        android:shadowRadius="3" />
+        android:textColor="@color/glass_text" android:textSize="14sp" android:textStyle="bold" />
 </LinearLayout><LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
     android:layout_marginEnd="6dp" android:background="@drawable/monitor_chip" android:orientation="vertical"
     android:paddingStart="10dp" android:paddingTop="6dp" android:paddingEnd="10dp" android:paddingBottom="6dp">
@@ -77,11 +57,7 @@
         android:letterSpacing="0.1" android:text="RAM" android:textColor="#FFB48CFF" android:textSize="11sp" android:textStyle="bold" />
     <TextView android:id="@+id/mr_ram" android:layout_width="wrap_content" android:layout_height="wrap_content"
         android:layout_marginTop="1dp" android:includeFontPadding="false" android:maxLines="1" android:text="--"
-        android:textColor="#FFFFFFFF" android:textSize="14sp" android:textStyle="bold"
-        android:shadowColor="#66000000"
-        android:shadowDx="0"
-        android:shadowDy="1"
-        android:shadowRadius="3" />
+        android:textColor="@color/glass_text" android:textSize="14sp" android:textStyle="bold" />
 </LinearLayout><LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
     android:layout_marginEnd="6dp" android:background="@drawable/monitor_chip" android:orientation="vertical"
     android:paddingStart="10dp" android:paddingTop="6dp" android:paddingEnd="10dp" android:paddingBottom="6dp">
@@ -89,11 +65,7 @@
         android:letterSpacing="0.1" android:text="DISK" android:textColor="#FF4DD0C8" android:textSize="11sp" android:textStyle="bold" />
     <TextView android:id="@+id/mr_disk" android:layout_width="wrap_content" android:layout_height="wrap_content"
         android:layout_marginTop="1dp" android:includeFontPadding="false" android:maxLines="1" android:text="--"
-        android:textColor="#FFFFFFFF" android:textSize="14sp" android:textStyle="bold"
-        android:shadowColor="#66000000"
-        android:shadowDx="0"
-        android:shadowDy="1"
-        android:shadowRadius="3" />
+        android:textColor="@color/glass_text" android:textSize="14sp" android:textStyle="bold" />
 </LinearLayout>
 </LinearLayout>
 </LinearLayout>

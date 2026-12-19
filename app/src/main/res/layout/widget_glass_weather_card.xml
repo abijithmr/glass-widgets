@@ -34,20 +34,12 @@
                 android:fontFamily="sans-serif-medium"
                 android:includeFontPadding="false"
                 android:maxLines="1"
-                android:textColor="#FFFFFFFF"
-                android:textSize="16sp"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:textColor="@color/glass_text"
+                android:textSize="16sp" />
 
             <TextView
                 android:id="@+id/card_unit"
-                style="@style/GlassChip"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                style="@style/GlassChip" />
 
         </LinearLayout>
 
@@ -66,12 +58,8 @@
                 android:fontFamily="sans-serif-medium"
                 android:includeFontPadding="false"
                 android:text="--°C"
-                android:textColor="#FFFFFFFF"
-                android:textSize="56sp"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:textColor="@color/glass_text"
+                android:textSize="56sp" />
 
             <TextView
                 android:id="@+id/card_condition"
@@ -79,12 +67,8 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
                 android:includeFontPadding="false"
-                android:textColor="#E6FFFFFF"
-                android:textSize="16sp"
-                android:shadowColor="#66000000"
-                android:shadowDx="0"
-                android:shadowDy="1"
-                android:shadowRadius="3" />
+                android:textColor="@color/glass_text_2"
+                android:textSize="16sp" />
 
         </LinearLayout>
 
@@ -102,18 +86,10 @@
                 android:orientation="vertical">
                 <TextView
                     style="@style/GlassStatLabel"
-                    android:text="Humidity"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:text="Humidity" />
                 <TextView
                     android:id="@+id/card_humidity"
-                    style="@style/GlassStatValue"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    style="@style/GlassStatValue" />
             </LinearLayout>
 
             <LinearLayout
@@ -123,18 +99,10 @@
                 android:orientation="vertical">
                 <TextView
                     style="@style/GlassStatLabel"
-                    android:text="Wind"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:text="Wind" />
                 <TextView
                     android:id="@+id/card_wind"
-                    style="@style/GlassStatValue"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    style="@style/GlassStatValue" />
             </LinearLayout>
 
             <LinearLayout
@@ -144,18 +112,10 @@
                 android:orientation="vertical">
                 <TextView
                     style="@style/GlassStatLabel"
-                    android:text="Feels like"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:text="Feels like" />
                 <TextView
                     android:id="@+id/card_feels"
-                    style="@style/GlassStatValue"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    style="@style/GlassStatValue" />
             </LinearLayout>
 
         </LinearLayout>

@@ -28,7 +28,7 @@
                     android:id="@+id/mc_art"
                     android:layout_width="52dp"
                     android:layout_height="52dp"
-                    android:background="@drawable/glass_tile"
+                    android:background="@drawable/glass_inset"
                     android:gravity="center"
                     android:orientation="horizontal">
 
@@ -65,12 +65,8 @@
                     android:includeFontPadding="false"
                     android:maxLines="1"
                     android:text="Music"
-                    android:textColor="#FFFFFFFF"
-                    android:textSize="16sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text"
+                    android:textSize="16sp" />
 
                 <TextView
                     android:id="@+id/mc_sub"
@@ -80,12 +76,8 @@
                     android:ellipsize="end"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:textColor="#D9FFFFFF"
-                    android:textSize="12sp"
-                    android:shadowColor="#66000000"
-                    android:shadowDx="0"
-                    android:shadowDy="1"
-                    android:shadowRadius="3" />
+                    android:textColor="@color/glass_text_2"
+                    android:textSize="12sp" />
             </LinearLayout>
 
         </LinearLayout>
@@ -106,7 +98,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:includeFontPadding="false"
-                android:textColor="#CCFFFFFF"
+                android:textColor="@color/glass_text_3"
                 android:textSize="11sp" />
 
             <ProgressBar
@@ -126,7 +118,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:includeFontPadding="false"
-                android:textColor="#CCFFFFFF"
+                android:textColor="@color/glass_text_3"
                 android:textSize="11sp" />
         </LinearLayout>
 
