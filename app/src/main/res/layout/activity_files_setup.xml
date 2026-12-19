@@ -16,7 +16,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:fontFamily="sans-serif-medium"
-            android:text="Files widget"
+            android:text="@string/t_files_widget"
             android:textColor="@color/text_primary"
             android:textSize="28sp" />
 
@@ -24,7 +24,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:text="Pin the folders you open most. They sit on the left of the widget."
+            android:text="@string/t_pin_the_folders_you_open_most_they_sit"
             android:textColor="@color/text_secondary"
             android:textSize="15sp" />
 
@@ -48,7 +48,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-medium"
-                    android:text="File access"
+                    android:text="@string/t_file_access"
                     android:textColor="@color/text_primary"
                     android:textSize="17sp" />
 
@@ -65,7 +65,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:text="Allow file access" />
+                    android:text="@string/t_allow_file_access" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
@@ -90,7 +90,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-medium"
-                    android:text="Pinned folders"
+                    android:text="@string/t_pinned_folders"
                     android:textColor="@color/text_primary"
                     android:textSize="17sp" />
 
@@ -107,7 +107,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:text="Add folder" />
+                    android:text="@string/t_add_folder" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
@@ -131,7 +131,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-medium"
-                    android:text="Speed check"
+                    android:text="@string/t_speed_check"
                     android:textColor="@color/text_primary"
                     android:textSize="17sp" />
 
@@ -151,6 +151,6 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
-            android:text="Done" />
+            android:text="@string/t_done" />
     </LinearLayout>
 </ScrollView>

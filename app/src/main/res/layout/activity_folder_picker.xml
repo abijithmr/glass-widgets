@@ -11,7 +11,7 @@
         android:layout_marginStart="20dp"
         android:layout_marginTop="20dp"
         android:fontFamily="sans-serif-medium"
-        android:text="Pick a folder"
+        android:text="@string/t_pick_a_folder"
         android:textColor="@color/text_primary"
         android:textSize="26sp" />
 
@@ -27,7 +27,7 @@
             style="?attr/materialButtonOutlinedStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Up" />
+            android:text="@string/t_up" />
 
         <TextView
             android:id="@+id/picker_path"
@@ -54,7 +54,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:padding="20dp"
-        android:text="No folders inside this one."
+        android:text="@string/t_no_folders_inside_this_one"
         android:textColor="@color/text_secondary"
         android:textSize="14sp"
         android:visibility="gone" />
@@ -64,5 +64,5 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="20dp"
-        android:text="Pin this folder" />
+        android:text="@string/t_pin_this_folder" />
 </LinearLayout>

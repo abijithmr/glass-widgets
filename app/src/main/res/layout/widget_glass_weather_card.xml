@@ -86,7 +86,7 @@
                 android:orientation="vertical">
                 <TextView
                     style="@style/GlassStatLabel"
-                    android:text="Humidity" />
+                    android:text="@string/t_humidity" />
                 <TextView
                     android:id="@+id/card_humidity"
                     style="@style/GlassStatValue" />
@@ -99,7 +99,7 @@
                 android:orientation="vertical">
                 <TextView
                     style="@style/GlassStatLabel"
-                    android:text="Wind" />
+                    android:text="@string/t_wind" />
                 <TextView
                     android:id="@+id/card_wind"
                     style="@style/GlassStatValue" />
@@ -112,7 +112,7 @@
                 android:orientation="vertical">
                 <TextView
                     style="@style/GlassStatLabel"
-                    android:text="Feels like" />
+                    android:text="@string/t_feels_like" />
                 <TextView
                     android:id="@+id/card_feels"
                     style="@style/GlassStatValue" />

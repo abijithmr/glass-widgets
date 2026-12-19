@@ -91,9 +91,10 @@ class GlassFocusWidget : AppWidgetProvider() {
             // Duration list
             for ((index, rowId) in ROW_IDS.withIndex()) {
                 val selected = index == choice
-                views.setTextViewText(
+                views.setTextViewText(rowId, FocusController.LABELS[index])
+                views.setContentDescription(
                     rowId,
-                    (if (selected) "✓  " else "") + FocusController.LABELS[index]
+                    FocusController.LABELS[index] + if (selected) ", selected" else ""
                 )
                 views.setInt(
                     rowId,

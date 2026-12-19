@@ -43,7 +43,7 @@
                     android:layout_marginStart="8dp"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:text="Recent"
+                    android:text="@string/t_recent"
                     android:textColor="@color/glass_text_2"
                     android:textSize="13sp" />
             </LinearLayout>
@@ -56,7 +56,7 @@
                 android:layout_marginTop="9dp"
                 android:layout_marginBottom="6dp"
                 android:includeFontPadding="false"
-                android:text="Pinned"
+                android:text="@string/t_pinned"
                 android:textColor="@color/glass_text_3"
                 android:textSize="11sp" />
 
@@ -258,7 +258,7 @@
                     android:layout_marginStart="8dp"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:text="Search"
+                    android:text="@string/t_search"
                     android:textColor="@color/glass_text_3"
                     android:textSize="13sp" />
             </LinearLayout>
@@ -287,7 +287,7 @@
                     android:layout_marginStart="8dp"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:text="Pin folder"
+                    android:text="@string/t_pin_folder"
                     android:textColor="@color/glass_text_3"
                     android:textSize="13sp" />
             </LinearLayout>
@@ -318,7 +318,7 @@
                     android:layout_width="32dp"
                     android:layout_height="32dp"
                     android:background="@drawable/files_back_bg"
-                    android:contentDescription="Back"
+                    android:contentDescription="@string/t_back"
                     android:padding="4dp"
                     android:src="@drawable/ic_chevron_left" />
 
@@ -358,7 +358,7 @@
                     android:layout_height="32dp"
                     android:layout_marginStart="6dp"
                     android:background="@drawable/files_back_bg"
-                    android:contentDescription="Change sort order"
+                    android:contentDescription="@string/t_change_sort_order"
                     android:padding="6dp"
                     android:src="@drawable/ic_sort" />
 
@@ -368,7 +368,7 @@
                     android:layout_height="32dp"
                     android:layout_marginStart="6dp"
                     android:background="@drawable/files_back_bg"
-                    android:contentDescription="Select an item for actions"
+                    android:contentDescription="@string/t_select_an_item_for_actions"
                     android:padding="6dp"
                     android:src="@drawable/ic_select" />
             </LinearLayout>
@@ -398,7 +398,7 @@
                     android:layout_height="match_parent"
                     android:gravity="center"
                     android:padding="12dp"
-                    android:text="Pinned folders open here"
+                    android:text="@string/t_pinned_folders_open_here"
                     android:textColor="@color/glass_text_3"
                     android:textSize="14sp" />
             </FrameLayout>

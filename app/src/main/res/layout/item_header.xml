@@ -186,28 +186,28 @@
                 style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Clocks" />
+                android:text="@string/t_clocks" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_weather"
                 style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Weather" />
+                android:text="@string/t_weather" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_calendar"
                 style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Calendar" />
+                android:text="@string/t_calendar" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_controls"
                 style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Controls" />
+                android:text="@string/t_controls" />
 
         </com.google.android.material.chip.ChipGroup>
     </HorizontalScrollView>

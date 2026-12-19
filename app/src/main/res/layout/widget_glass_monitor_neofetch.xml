@@ -32,10 +32,10 @@
                     android:includeFontPadding="false"
                     android:layout_marginTop="8dp"
                     android:fontFamily="monospace"
-                    android:text="System"
+                    android:text="@string/t_system"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/nf_up"
@@ -83,7 +83,7 @@
                     android:text="OS"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/nf_v1"
@@ -110,10 +110,10 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
-                    android:text="Device"
+                    android:text="@string/t_device"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/nf_v2"
@@ -143,7 +143,7 @@
                     android:text="SoC"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/nf_v3"
@@ -170,10 +170,10 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
-                    android:text="CPU"
+                    android:text="@string/t_cpu"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/nf_v4"
@@ -200,10 +200,10 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
-                    android:text="Temp"
+                    android:text="@string/t_temp"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/nf_v5"
@@ -230,10 +230,10 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
-                    android:text="Memory"
+                    android:text="@string/t_memory"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/nf_v6"
@@ -260,10 +260,10 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
-                    android:text="Disk"
+                    android:text="@string/t_disk"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/nf_v7"
@@ -290,10 +290,10 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
-                    android:text="Battery"
+                    android:text="@string/t_battery"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/nf_v8"

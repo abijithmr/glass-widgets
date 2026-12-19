@@ -59,7 +59,7 @@
                 android:layout_marginStart="8dp"
                 android:fontFamily="sans-serif-medium"
                 android:includeFontPadding="false"
-                android:text="Sound"
+                android:text="@string/t_sound"
                 android:textColor="@color/glass_text"
                 android:textSize="16sp" />
 

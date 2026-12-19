@@ -65,7 +65,7 @@
                     android:fontFamily="sans-serif-medium"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:text="Music"
+                    android:text="@string/t_music"
                     android:textColor="@color/glass_text"
                     android:textSize="17sp" />
 
@@ -77,7 +77,7 @@
                     android:ellipsize="end"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:text="Tap to open"
+                    android:text="@string/t_tap_to_open"
                     android:textColor="@color/glass_text_2"
                     android:textSize="12sp" />
             </LinearLayout>

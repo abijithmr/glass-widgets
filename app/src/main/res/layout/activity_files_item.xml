@@ -52,7 +52,7 @@
                 android:paddingTop="14dp"
                 android:paddingEnd="12dp"
                 android:paddingBottom="14dp"
-                android:text="Share"
+                android:text="@string/t_share"
                 android:textColor="#F2FFFFFF"
                 android:textSize="16sp" />
 
@@ -65,7 +65,7 @@
                 android:paddingTop="14dp"
                 android:paddingEnd="12dp"
                 android:paddingBottom="14dp"
-                android:text="Rename"
+                android:text="@string/t_rename"
                 android:textColor="#F2FFFFFF"
                 android:textSize="16sp" />
 
@@ -78,7 +78,7 @@
                 android:paddingTop="14dp"
                 android:paddingEnd="12dp"
                 android:paddingBottom="14dp"
-                android:text="Copy path"
+                android:text="@string/t_copy_path"
                 android:textColor="#F2FFFFFF"
                 android:textSize="16sp" />
 
@@ -91,7 +91,7 @@
                 android:paddingTop="14dp"
                 android:paddingEnd="12dp"
                 android:paddingBottom="14dp"
-                android:text="Delete"
+                android:text="@string/t_delete"
                 android:textColor="#FFFF8A80"
                 android:textSize="16sp" />
 
@@ -134,7 +134,7 @@
                 android:gravity="center"
                 android:paddingTop="12dp"
                 android:paddingBottom="12dp"
-                android:text="Cancel"
+                android:text="@string/t_cancel"
                 android:textColor="#FFFFFFFF"
                 android:textSize="15sp" />
 
@@ -149,7 +149,7 @@
                 android:gravity="center"
                 android:paddingTop="12dp"
                 android:paddingBottom="12dp"
-                android:text="Save"
+                android:text="@string/t_save"
                 android:textColor="#FFFFFFFF"
                 android:textSize="15sp" />
 
@@ -190,7 +190,7 @@
                 android:gravity="center"
                 android:paddingTop="12dp"
                 android:paddingBottom="12dp"
-                android:text="Cancel"
+                android:text="@string/t_cancel"
                 android:textColor="#FFFFFFFF"
                 android:textSize="15sp" />
 
@@ -205,7 +205,7 @@
                 android:gravity="center"
                 android:paddingTop="12dp"
                 android:paddingBottom="12dp"
-                android:text="Delete"
+                android:text="@string/t_delete"
                 android:textColor="#FFFFC9C4"
                 android:textSize="15sp" />
 

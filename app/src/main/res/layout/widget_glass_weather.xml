@@ -64,13 +64,12 @@
                 android:gravity="end"
                 android:orientation="vertical">
 
-                <TextView
+                <ImageView
                     android:id="@+id/weather_icon"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:includeFontPadding="false"
-                    android:text="🌡️"
-                    android:textSize="24sp" />
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter" />
 
                 <TextView
                     android:id="@+id/weather_feels"
@@ -120,37 +119,37 @@
             <TextView
                 android:id="@+id/day_0"
                 style="@style/GlassDay"
-                android:text="MON" />
+                android:text="@string/t_mon" />
 
             <TextView
                 android:id="@+id/day_1"
                 style="@style/GlassDay"
-                android:text="TUE" />
+                android:text="@string/t_tue" />
 
             <TextView
                 android:id="@+id/day_2"
                 style="@style/GlassDay"
-                android:text="WED" />
+                android:text="@string/t_wed" />
 
             <TextView
                 android:id="@+id/day_3"
                 style="@style/GlassDay"
-                android:text="THU" />
+                android:text="@string/t_thu" />
 
             <TextView
                 android:id="@+id/day_4"
                 style="@style/GlassDay"
-                android:text="FRI" />
+                android:text="@string/t_fri" />
 
             <TextView
                 android:id="@+id/day_5"
                 style="@style/GlassDay"
-                android:text="SAT" />
+                android:text="@string/t_sat" />
 
             <TextView
                 android:id="@+id/day_6"
                 style="@style/GlassDay"
-                android:text="SUN" />
+                android:text="@string/t_sun" />
 
         </LinearLayout>
 

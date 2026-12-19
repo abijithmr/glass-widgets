@@ -11,15 +11,15 @@
         android:layout_height="match_parent"
         android:orientation="vertical">
 
-        <TextView
+        <TextView android:fontFamily="sans-serif-medium"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:includeFontPadding="false"
-            android:letterSpacing="0.1"
-            android:text="BATTERY"
+
+            android:text="@string/t_battery"
             android:textColor="@color/glass_text_2"
             android:textSize="11sp"
-            android:textStyle="bold" />
+             />
 
         <TextView
             android:id="@+id/battery_percent"

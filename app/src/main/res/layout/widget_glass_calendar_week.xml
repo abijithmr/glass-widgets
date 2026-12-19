@@ -126,7 +126,7 @@
             <TextView
                 android:id="@+id/btn_open_calendar"
                 style="@style/GlassChip"
-                android:text="Open calendar" />
+                android:text="@string/t_open_calendar" />
 
             <FrameLayout
                 android:layout_width="0dp"
@@ -136,7 +136,7 @@
             <TextView
                 android:id="@+id/btn_new_event"
                 style="@style/GlassChip"
-                android:text="+ New event" />
+                android:text="@string/t_new_event" />
 
         </LinearLayout>
 

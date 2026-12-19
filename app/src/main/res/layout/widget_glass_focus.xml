@@ -91,7 +91,7 @@
             android:layout_marginStart="2dp"
             android:layout_marginTop="14dp"
             android:includeFontPadding="false"
-            android:text="Mode"
+            android:text="@string/t_mode"
             android:textColor="@color/glass_text_2"
             android:textSize="12sp" />
 

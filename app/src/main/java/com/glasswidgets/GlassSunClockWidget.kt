@@ -22,7 +22,14 @@ import java.util.Calendar
  */
 class GlassSunClockWidget : DailyWidget() {
 
-    override fun build(context: Context, appWidgetId: Int): RemoteViews = create(context)
+    override fun build(context: Context, appWidgetId: Int): RemoteViews {
+        val views = create(context)
+        val scale = Glass.sizeScale(context, appWidgetId, 250f, 110f)
+        views.setTextViewTextSize(R.id.sc_time, android.util.TypedValue.COMPLEX_UNIT_SP, 54f * scale)
+        views.setTextViewTextSize(R.id.sc_date, android.util.TypedValue.COMPLEX_UNIT_SP, 14f * scale)
+        views.setTextViewTextSize(R.id.sc_weather, android.util.TypedValue.COMPLEX_UNIT_SP, 15f * scale)
+        return views
+    }
 
     override fun onEnabled(context: Context) {
         super.onEnabled(context)

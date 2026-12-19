@@ -28,6 +28,15 @@ abstract class DailyWidget : AppWidgetProvider() {
         scheduleMidnight(context)
     }
 
+    override fun onAppWidgetOptionsChanged(
+        context: Context,
+        appWidgetManager: AppWidgetManager,
+        appWidgetId: Int,
+        newOptions: android.os.Bundle
+    ) {
+        appWidgetManager.updateAppWidget(appWidgetId, build(context, appWidgetId))
+    }
+
     override fun onReceive(context: Context, intent: Intent) {
         super.onReceive(context, intent)
         when (intent.action) {

@@ -64,7 +64,7 @@
                     android:fontFamily="sans-serif-medium"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:text="Music"
+                    android:text="@string/t_music"
                     android:textColor="@color/glass_text"
                     android:textSize="16sp" />
 

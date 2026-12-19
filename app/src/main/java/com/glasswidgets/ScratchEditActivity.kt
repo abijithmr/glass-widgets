@@ -151,7 +151,7 @@ class ScratchEditActivity : Activity() {
         findViewById<View>(R.id.scratch_line_top).setBackgroundColor(c.line)
         findViewById<View>(R.id.scratch_line_bottom).setBackgroundColor(c.line)
         findViewById<TextView>(R.id.scratch_title).setTextColor(c.text)
-        findViewById<TextView>(R.id.scratch_more).setTextColor(c.text)
+        findViewById<android.widget.ImageView>(R.id.scratch_more).setColorFilter(c.text)
         status.setBackgroundColor(c.strip)
         status.setTextColor(c.sub)
         field.setTextColor(c.text)

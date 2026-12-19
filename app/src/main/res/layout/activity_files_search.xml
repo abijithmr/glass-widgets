@@ -22,7 +22,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="@drawable/search_field_bg"
-            android:hint="Search files by name"
+            android:hint="@string/t_search_files_by_name"
             android:imeOptions="actionSearch"
             android:inputType="text"
             android:maxLines="1"

@@ -19,16 +19,16 @@
             android:paddingStart="4dp"
             android:paddingEnd="4dp">
 
-                <TextView
+                <TextView android:fontFamily="sans-serif-medium"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:layout_weight="1"
-                    android:letterSpacing="0.1"
-                    android:text="CPU CORES"
+
+                    android:text="@string/t_cpu_cores"
                     android:textColor="@color/glass_text"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/me_head"
@@ -71,15 +71,15 @@
                 android:paddingEnd="6dp"
                 android:paddingBottom="6dp">
 
-                <TextView
+                <TextView android:fontFamily="sans-serif-medium"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
-                    android:letterSpacing="0.08"
-                    android:text="CPU TEMP"
+
+                    android:text="@string/t_cpu_temp"
                     android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/me_ct"
@@ -106,15 +106,15 @@
                 android:paddingEnd="6dp"
                 android:paddingBottom="6dp">
 
-                <TextView
+                <TextView android:fontFamily="sans-serif-medium"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
-                    android:letterSpacing="0.08"
-                    android:text="MEMORY"
+
+                    android:text="@string/t_memory"
                     android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/me_mem"
@@ -141,15 +141,15 @@
                 android:paddingEnd="6dp"
                 android:paddingBottom="6dp">
 
-                <TextView
+                <TextView android:fontFamily="sans-serif-medium"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
-                    android:letterSpacing="0.08"
-                    android:text="STORAGE"
+
+                    android:text="@string/t_storage"
                     android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/me_stor"
@@ -176,15 +176,15 @@
                 android:paddingEnd="6dp"
                 android:paddingBottom="6dp">
 
-                <TextView
+                <TextView android:fontFamily="sans-serif-medium"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
-                    android:letterSpacing="0.08"
-                    android:text="BATTERY"
+
+                    android:text="@string/t_battery"
                     android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                     android:id="@+id/me_bat"

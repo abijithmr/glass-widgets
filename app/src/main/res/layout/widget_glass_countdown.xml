@@ -21,7 +21,7 @@
             android:fontFamily="sans-serif-medium"
             android:includeFontPadding="false"
             android:maxLines="1"
-            android:text="Birthday"
+            android:text="@string/t_birthday"
             android:textColor="@color/glass_text_2"
             android:textSize="15sp" />
 
@@ -46,7 +46,7 @@
             android:ellipsize="end"
             android:includeFontPadding="false"
             android:maxLines="1"
-            android:text="days left"
+            android:text="@string/t_days_left"
             android:textColor="@color/glass_text_3"
             android:textSize="14sp" />
 
@@ -58,7 +58,7 @@
             android:ellipsize="end"
             android:includeFontPadding="false"
             android:maxLines="1"
-            android:text="18 Nov 2026"
+            android:text="@string/t_18_nov_2026"
             android:textColor="@color/glass_text_3"
             android:textSize="12sp" />
 

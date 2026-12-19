@@ -12,7 +12,14 @@ import java.util.Calendar
  */
 class GlassClockWeatherWidget : DailyWidget() {
 
-    override fun build(context: Context, appWidgetId: Int): RemoteViews = create(context)
+    override fun build(context: Context, appWidgetId: Int): RemoteViews {
+        val views = create(context)
+        val scale = Glass.sizeScale(context, appWidgetId, 200f, 120f)
+        views.setTextViewTextSize(R.id.cw_time, android.util.TypedValue.COMPLEX_UNIT_SP, 68f * scale)
+        views.setTextViewTextSize(R.id.cw_date, android.util.TypedValue.COMPLEX_UNIT_SP, 16f * scale)
+        views.setTextViewTextSize(R.id.cw_weather, android.util.TypedValue.COMPLEX_UNIT_SP, 16f * scale)
+        return views
+    }
 
     override fun onEnabled(context: Context) {
         super.onEnabled(context)
@@ -57,7 +64,7 @@ class GlassClockWeatherWidget : DailyWidget() {
         }
 
         /** True between sunset and sunrise, once the city's sun times are known. */
-        private fun isNight(context: Context, preview: Boolean): Boolean {
+        fun isNight(context: Context, preview: Boolean): Boolean {
             if (preview) return false
             val sun = WeatherRepository.sunTimes(context) ?: return false
             val now = Calendar.getInstance()

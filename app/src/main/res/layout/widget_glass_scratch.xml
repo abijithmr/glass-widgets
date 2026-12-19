@@ -23,7 +23,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:includeFontPadding="false"
-            android:text="Scratchpad"
+            android:text="@string/t_scratchpad"
             android:textColor="#FF1D2330"
             android:textSize="14.5sp"
             android:textStyle="bold" />
@@ -180,7 +180,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:includeFontPadding="false"
-            android:text="Plain text · UTF-8"
+            android:text="@string/t_plain_text_utf_8"
             android:textColor="#FF5F697A"
             android:textSize="12sp" />
 
@@ -193,7 +193,7 @@
             android:includeFontPadding="false"
             android:paddingStart="18dp"
             android:paddingEnd="18dp"
-            android:text="Write"
+            android:text="@string/t_write"
             android:textColor="#FFFFFFFF"
             android:textSize="13sp"
             android:textStyle="bold" />

@@ -180,4 +180,17 @@ object Glass {
             }
         }
     }
+
+    /**
+     * How much bigger or smaller than its default size a widget has been resized to
+     * (1 = default), so text can follow the widget instead of staying one fixed size.
+     */
+    fun sizeScale(context: Context, appWidgetId: Int, baseWidthDp: Float, baseHeightDp: Float): Float {
+        val options = android.appwidget.AppWidgetManager.getInstance(context)
+            .getAppWidgetOptions(appWidgetId)
+        val w = options.getInt(android.appwidget.AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 0)
+        val h = options.getInt(android.appwidget.AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT, 0)
+        if (w <= 0 || h <= 0) return 1f
+        return minOf(w / baseWidthDp, h / baseHeightDp).coerceIn(0.8f, 1.5f)
+    }
 }

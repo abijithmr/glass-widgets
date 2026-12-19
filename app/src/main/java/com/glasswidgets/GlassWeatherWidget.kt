@@ -44,10 +44,16 @@ class GlassWeatherWidget : DailyWidget() {
                 celsius?.let { WeatherRepository.temperature(context, it) }
 
             views.setTextViewText(R.id.weather_temp, tempText(shown(snapshot?.temp), unit))
-            views.setTextViewText(
-                R.id.weather_icon,
-                if (snapshot != null) WeatherRepository.symbolFor(snapshot.code) else "🌡️"
-            )
+            if (snapshot != null) {
+                views.setViewVisibility(R.id.weather_icon, android.view.View.VISIBLE)
+                views.setImageViewBitmap(
+                    R.id.weather_icon,
+                    WxIcon.bitmap(snapshot.code, GlassClockWeatherWidget.isNight(context, preview))
+                )
+                views.setContentDescription(R.id.weather_icon, WeatherRepository.describe(snapshot.code))
+            } else {
+                views.setViewVisibility(R.id.weather_icon, android.view.View.GONE)
+            }
             views.setTextViewText(
                 R.id.weather_feels,
                 when {
@@ -56,8 +62,8 @@ class GlassWeatherWidget : DailyWidget() {
                     else -> "Updating…"
                 }
             )
-            views.setTextViewText(R.id.weather_high, "↑ ${shown(snapshot?.hi)?.toString() ?: "--"}°")
-            views.setTextViewText(R.id.weather_low, "↓ ${shown(snapshot?.lo)?.toString() ?: "--"}°")
+            views.setTextViewText(R.id.weather_high, "H ${shown(snapshot?.hi)?.toString() ?: "--"}°")
+            views.setTextViewText(R.id.weather_low, "L ${shown(snapshot?.lo)?.toString() ?: "--"}°")
 
             val setup = Intent(context, WeatherSetupActivity::class.java)
             views.setOnClickPendingIntent(R.id.widget_root, Glass.activity(context, setup, 3))

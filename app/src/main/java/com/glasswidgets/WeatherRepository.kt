@@ -169,21 +169,6 @@ object WeatherRepository {
         return p.getInt("w_rise", 0) to p.getInt("w_set", 0)
     }
 
-    /** A simple symbol for a WMO weather code. */
-    fun symbolFor(code: Int): String = when (code) {
-        0 -> "☀️"
-        1, 2 -> "🌤️"
-        3 -> "☁️"
-        45, 48 -> "🌫️"
-        in 51..57 -> "🌦️"
-        in 61..67 -> "🌧️"
-        in 71..77 -> "❄️"
-        in 80..82 -> "🌦️"
-        in 85..86 -> "❄️"
-        in 95..99 -> "⛈️"
-        else -> "🌡️"
-    }
-
     private fun httpGet(url: String): String {
         val connection = URL(url).openConnection() as HttpURLConnection
         connection.connectTimeout = 10_000

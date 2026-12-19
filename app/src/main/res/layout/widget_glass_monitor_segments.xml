@@ -17,7 +17,7 @@
 
 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
     <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
-        android:includeFontPadding="false" android:letterSpacing="0.08" android:text="SYSTEM"
+        android:includeFontPadding="false" android:text="@string/t_system"
         android:textColor="@color/glass_text" android:textSize="12sp" android:textStyle="bold" />
     <TextView android:id="@+id/ms_updated" android:layout_width="wrap_content" android:layout_height="wrap_content"
         android:includeFontPadding="false" android:text="" android:textColor="@color/glass_text_2" android:textSize="11sp" />
@@ -25,8 +25,8 @@
 <FrameLayout android:layout_width="match_parent" android:layout_height="4dp" />
 <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
     android:gravity="center_vertical" android:orientation="horizontal">
-    <TextView android:layout_width="46dp" android:layout_height="wrap_content" android:includeFontPadding="false"
-        android:letterSpacing="0.1" android:text="CPU" android:textColor="@color/glass_text_3" android:textSize="11sp" android:textStyle="bold" />
+    <TextView android:fontFamily="sans-serif-medium" android:layout_width="46dp" android:layout_height="wrap_content" android:includeFontPadding="false"
+ android:text="@string/t_cpu" android:textColor="@color/glass_text_3" android:textSize="11sp"  />
     <ImageView android:id="@+id/ms_b_cpu" android:layout_width="0dp" android:layout_height="12dp" android:layout_marginEnd="10dp"
         android:layout_weight="1" android:importantForAccessibility="no" android:scaleType="fitXY" />
     <TextView android:id="@+id/ms_v_cpu" android:layout_width="54dp" android:layout_height="wrap_content" android:gravity="end"
@@ -35,8 +35,8 @@
 </LinearLayout>
 <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
     android:gravity="center_vertical" android:orientation="horizontal">
-    <TextView android:layout_width="46dp" android:layout_height="wrap_content" android:includeFontPadding="false"
-        android:letterSpacing="0.1" android:text="TEMP" android:textColor="@color/glass_text_3" android:textSize="11sp" android:textStyle="bold" />
+    <TextView android:fontFamily="sans-serif-medium" android:layout_width="46dp" android:layout_height="wrap_content" android:includeFontPadding="false"
+ android:text="@string/t_temp" android:textColor="@color/glass_text_3" android:textSize="11sp"  />
     <ImageView android:id="@+id/ms_b_temp" android:layout_width="0dp" android:layout_height="12dp" android:layout_marginEnd="10dp"
         android:layout_weight="1" android:importantForAccessibility="no" android:scaleType="fitXY" />
     <TextView android:id="@+id/ms_v_temp" android:layout_width="54dp" android:layout_height="wrap_content" android:gravity="end"
@@ -45,8 +45,8 @@
 </LinearLayout>
 <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
     android:gravity="center_vertical" android:orientation="horizontal">
-    <TextView android:layout_width="46dp" android:layout_height="wrap_content" android:includeFontPadding="false"
-        android:letterSpacing="0.1" android:text="BATT" android:textColor="@color/glass_text_3" android:textSize="11sp" android:textStyle="bold" />
+    <TextView android:fontFamily="sans-serif-medium" android:layout_width="46dp" android:layout_height="wrap_content" android:includeFontPadding="false"
+ android:text="@string/t_batt" android:textColor="@color/glass_text_3" android:textSize="11sp"  />
     <ImageView android:id="@+id/ms_b_bat" android:layout_width="0dp" android:layout_height="12dp" android:layout_marginEnd="10dp"
         android:layout_weight="1" android:importantForAccessibility="no" android:scaleType="fitXY" />
     <TextView android:id="@+id/ms_v_bat" android:layout_width="54dp" android:layout_height="wrap_content" android:gravity="end"
@@ -55,8 +55,8 @@
 </LinearLayout>
 <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
     android:gravity="center_vertical" android:orientation="horizontal">
-    <TextView android:layout_width="46dp" android:layout_height="wrap_content" android:includeFontPadding="false"
-        android:letterSpacing="0.1" android:text="RAM" android:textColor="@color/glass_text_3" android:textSize="11sp" android:textStyle="bold" />
+    <TextView android:fontFamily="sans-serif-medium" android:layout_width="46dp" android:layout_height="wrap_content" android:includeFontPadding="false"
+ android:text="@string/t_ram" android:textColor="@color/glass_text_3" android:textSize="11sp"  />
     <ImageView android:id="@+id/ms_b_ram" android:layout_width="0dp" android:layout_height="12dp" android:layout_marginEnd="10dp"
         android:layout_weight="1" android:importantForAccessibility="no" android:scaleType="fitXY" />
     <TextView android:id="@+id/ms_v_ram" android:layout_width="54dp" android:layout_height="wrap_content" android:gravity="end"
@@ -65,8 +65,8 @@
 </LinearLayout>
 <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
     android:gravity="center_vertical" android:orientation="horizontal">
-    <TextView android:layout_width="46dp" android:layout_height="wrap_content" android:includeFontPadding="false"
-        android:letterSpacing="0.1" android:text="DISK" android:textColor="@color/glass_text_3" android:textSize="11sp" android:textStyle="bold" />
+    <TextView android:fontFamily="sans-serif-medium" android:layout_width="46dp" android:layout_height="wrap_content" android:includeFontPadding="false"
+ android:text="@string/t_disk" android:textColor="@color/glass_text_3" android:textSize="11sp"  />
     <ImageView android:id="@+id/ms_b_disk" android:layout_width="0dp" android:layout_height="12dp" android:layout_marginEnd="10dp"
         android:layout_weight="1" android:importantForAccessibility="no" android:scaleType="fitXY" />
     <TextView android:id="@+id/ms_v_disk" android:layout_width="54dp" android:layout_height="wrap_content" android:gravity="end"

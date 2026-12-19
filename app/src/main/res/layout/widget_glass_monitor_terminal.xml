@@ -26,7 +26,7 @@
                     android:includeFontPadding="false"
                     android:layout_weight="1"
                     android:fontFamily="monospace"
-                    android:text="System"
+                    android:text="@string/t_system"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp" />
 
@@ -60,10 +60,10 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
-                    android:text="CPU"
+                    android:text="@string/t_cpu"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
             <ImageView
                 android:id="@+id/mt_bar_cpu"
                 android:layout_width="0dp"
@@ -98,10 +98,10 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
-                    android:text="TEMP"
+                    android:text="@string/t_temp"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
             <ImageView
                 android:id="@+id/mt_bar_temp"
                 android:layout_width="0dp"
@@ -136,10 +136,10 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
-                    android:text="MEM"
+                    android:text="@string/t_mem"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
             <ImageView
                 android:id="@+id/mt_bar_mem"
                 android:layout_width="0dp"
@@ -174,10 +174,10 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
-                    android:text="DISK"
+                    android:text="@string/t_disk"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
             <ImageView
                 android:id="@+id/mt_bar_disk"
                 android:layout_width="0dp"
@@ -212,10 +212,10 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
-                    android:text="BAT"
+                    android:text="@string/t_batt"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
             <ImageView
                 android:id="@+id/mt_bar_bat"
                 android:layout_width="0dp"
@@ -250,10 +250,10 @@
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:fontFamily="monospace"
-                    android:text="B.TMP"
+                    android:text="@string/t_batt_temp"
                     android:textColor="@color/glass_text_3"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
             <ImageView
                 android:id="@+id/mt_bar_btmp"
                 android:layout_width="0dp"

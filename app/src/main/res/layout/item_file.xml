@@ -23,7 +23,7 @@
             android:importantForAccessibility="no"
             android:scaleType="fitCenter" />
 
-        <TextView
+        <TextView android:fontFamily="sans-serif-medium"
             android:id="@+id/item_ext"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -33,7 +33,7 @@
             android:maxLines="1"
             android:textColor="#FF334155"
             android:textSize="11sp"
-            android:textStyle="bold" />
+             />
     </FrameLayout>
 
     <TextView

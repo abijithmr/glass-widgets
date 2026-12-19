@@ -19,16 +19,16 @@
             android:paddingStart="4dp"
             android:paddingEnd="4dp">
 
-                <TextView
+                <TextView android:fontFamily="sans-serif-medium"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:layout_weight="1"
-                    android:letterSpacing="0.1"
-                    android:text="SYSTEM MONITOR"
+
+                    android:text="@string/t_system_monitor"
                     android:textColor="@color/glass_text"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                 android:id="@+id/mg_updated"
@@ -90,16 +90,16 @@
                     </LinearLayout>
                 </FrameLayout>
 
-                <TextView
+                <TextView android:fontFamily="sans-serif-medium"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:layout_marginTop="4dp"
-                    android:letterSpacing="0.1"
-                    android:text="CPU"
+
+                    android:text="@string/t_cpu"
                     android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                 android:id="@+id/mg_cpu_sub"
@@ -156,16 +156,16 @@
                     </LinearLayout>
                 </FrameLayout>
 
-                <TextView
+                <TextView android:fontFamily="sans-serif-medium"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:layout_marginTop="4dp"
-                    android:letterSpacing="0.1"
-                    android:text="MEMORY"
+
+                    android:text="@string/t_memory"
                     android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                 android:id="@+id/mg_ram_sub"
@@ -222,16 +222,16 @@
                     </LinearLayout>
                 </FrameLayout>
 
-                <TextView
+                <TextView android:fontFamily="sans-serif-medium"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
                     android:layout_marginTop="4dp"
-                    android:letterSpacing="0.1"
-                    android:text="STORAGE"
+
+                    android:text="@string/t_storage"
                     android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                 android:id="@+id/mg_stor_sub"
@@ -269,15 +269,15 @@
                 android:paddingEnd="6dp"
                 android:paddingBottom="6dp">
 
-                <TextView
+                <TextView android:fontFamily="sans-serif-medium"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
-                    android:letterSpacing="0.1"
-                    android:text="CPU TEMP"
+
+                    android:text="@string/t_cpu_temp"
                     android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                 android:id="@+id/mg_ct_val"
@@ -315,15 +315,15 @@
                 android:paddingEnd="6dp"
                 android:paddingBottom="6dp">
 
-                <TextView
+                <TextView android:fontFamily="sans-serif-medium"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
-                    android:letterSpacing="0.1"
-                    android:text="BATT TEMP"
+
+                    android:text="@string/t_battery_temp"
                     android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                 android:id="@+id/mg_bt_val"
@@ -361,15 +361,15 @@
                 android:paddingEnd="6dp"
                 android:paddingBottom="6dp">
 
-                <TextView
+                <TextView android:fontFamily="sans-serif-medium"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
-                    android:letterSpacing="0.1"
-                    android:text="BATTERY"
+
+                    android:text="@string/t_battery"
                     android:textColor="@color/glass_text_2"
                     android:textSize="11sp"
-                    android:textStyle="bold" />
+                     />
 
                 <TextView
                 android:id="@+id/mg_ba_val"
